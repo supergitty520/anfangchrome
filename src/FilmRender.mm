@@ -366,7 +366,7 @@ static void render(NSArray<NSString *> *a) {
     }
     CIImage *out=[CIImage imageWithBitmapData:pixels bytesPerRow:w*sizeof(Pixel) size:CGSizeMake(w,h) format:kCIFormatRGBAf colorSpace:space];
     CGColorSpaceRelease(space);
-    NSString *recipe=[NSString stringWithFormat:@"AnfangChrome/2.5.2 engine=%@ stock=%@ medium=%@ push=%@ grain=%@ halo=%@ seed=%@",engine,a[5],paperName,a[7],a[8],a[9],a[10]];
+    NSString *recipe=[NSString stringWithFormat:@"AnfangChrome/1.0.0 engine=%@ stock=%@ medium=%@ push=%@ grain=%@ halo=%@ seed=%@",engine,a[5],paperName,a[7],a[8],a[9],a[10]];
     const Output output=jpeg ? (proof ? Output::PreviewJPEG : Output::FinalJPEG) : Output::TIFF;
     writeImage([out imageByCroppingToRect:crop(g)],a[3],output,proof?@{}:meta,proof?nil:recipe);
 }

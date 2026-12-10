@@ -31,7 +31,7 @@ Calibration targets are digital reference renders. Accuracy against physical rol
 
 ## Install and use
 
-1. Unzip **AnfangChrome-macOS-2.5.2.zip** from the [v2.5.2 release assets](https://github.com/supergitty520/anfangchrome/releases/tag/v2.5.2). Move the entire `AnfangChrome.lrplugin` folder to a permanent location. For a source checkout, run the build below first.
+1. Unzip **AnfangChrome-macOS-1.0.0.zip** from the [v1.0.0 release assets](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0). Move the entire `AnfangChrome.lrplugin` folder to a permanent location. For a source checkout, run the build below first.
 2. In Lightroom Classic, open **File → Plug-in Manager → Add** and select that folder. The included renderer and workbench target macOS 12 or later on Apple Silicon and Intel. The native binaries use ad-hoc signatures and have not been notarized by Apple.
 3. Select one or more photographs and choose **File → Plug-in Extras → 胶片冲印…**. The workbench UI is in Chinese. Compare the Lightroom rendition with stations A, B and C, then select the stations to export. The batch uses the same recipes and allows per-photo output selections.
 4. Export an **8-bit sRGB JPEG** or a **16-bit Display P3 TIFF**. AnfangChrome imports the result into the catalogue as a separate file. Processing runs locally.

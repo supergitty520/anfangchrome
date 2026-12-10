@@ -273,7 +273,7 @@ local function sessionBody(ctx)
                 f:row{text('同步查看'),f:popup_menu{value=bind('zoom'),items={{title='整幅',value='fit'},{title='100% 局部',value='detail'}}},
                     slider('水平','x',0,100),slider('垂直','y',0,100)},
                 f:row{spacing=8,text('冲印引擎'),f:popup_menu{value=bind('engine'),width=153,
-                    items={{title='实测优先 · 2.5.2',value='matched'},{title='光谱 · 81 波段',value='spectral'},{title='经典 · 1.0',value='classic'}}},
+                    items={{title='实测优先 · 1.0.0',value='matched'},{title='光谱 · 81 波段',value='spectral'},{title='经典',value='classic'}}},
                     f:static_text{title=bind('status'),width=450,height_in_lines=2}}},
             f:column{spacing=5,
                 popup('group',Library.groups),f:checkbox{title='仅看收藏',value=bind('onlyFav')},

@@ -6,8 +6,8 @@
 <key>CFBundleName</key><string>AnfangChrome Studio</string>
 <key>CFBundleDisplayName</key><string>AnfangChrome 选片台</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>2.5.2</string>
-<key>CFBundleVersion</key><string>252</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>CFBundleVersion</key><string>1.0.0</string>
 <key>LSMinimumSystemVersion</key><string>12.0</string>
 <key>NSHighResolutionCapable</key><true/>
 </dict></plist>

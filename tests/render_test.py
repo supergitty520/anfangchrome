@@ -89,7 +89,7 @@ with tempfile.TemporaryDirectory(prefix='anfangchrome-test-') as directory:
     tif = d/'wide.tif';develop(original,tif,'P400','matte',0,31,10,fmt='tiff')
     with Image.open(tif) as im:
         assert im.size==(w,h) and min(im.tag_v2[258])==16 and im.info.get('icc_profile')
-    assert b'AnfangChrome/2.5.2 engine=spectral' in tif.read_bytes() or 'AnfangChrome/2.5.2 engine=spectral' in subprocess.check_output(['exiftool','-UserComment',str(tif)],text=True)
+    assert b'AnfangChrome/1.0.0 engine=spectral' in tif.read_bytes() or 'AnfangChrome/1.0.0 engine=spectral' in subprocess.check_output(['exiftool','-UserComment',str(tif)],text=True)
     develop(original,d/'wrong.tif','X400','projector',0,50,10,fmt='tiff',success=False)
     assert not (d/'wrong.tif').exists()
     assert hashlib.sha256(original.read_bytes()).digest()==original_digest

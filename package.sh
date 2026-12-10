@@ -1,9 +1,9 @@
 #!/bin/sh
-# Package the built plug-in and its notices for the v2.5.2 release.
+# Package the built plug-in and its notices for the v1.0.0 release.
 set -eu
 cd "$(dirname "$0")"
 plugin=AnfangChrome.lrplugin
-asset=AnfangChrome-macOS-2.5.2.zip
+asset=AnfangChrome-macOS-1.0.0.zip
 stage=$(mktemp -d)
 trap 'rm -rf "$stage"' EXIT
 for exe in "$plugin/film-render" "$plugin/AnfangChrome Studio.app/Contents/MacOS/AnfangChromeStudio"; do

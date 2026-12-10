@@ -29,7 +29,7 @@ AnfangChrome 是运行在 **macOS 版 Adobe Lightroom Classic** 中的本地胶�
 
 ## 安装与使用
 
-1. 解压 [v2.5.2 发行附件](https://github.com/supergitty520/anfangchrome/releases/tag/v2.5.2) **AnfangChrome-macOS-2.5.2.zip**，将整个 `AnfangChrome.lrplugin` 文件夹移到常用位置。如果下载的是源码，请先按下节说明构建。
+1. 解压 [v1.0.0 发行附件](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0) **AnfangChrome-macOS-1.0.0.zip**，将整个 `AnfangChrome.lrplugin` 文件夹移到常用位置。如果下载的是源码，请先按下节说明构建。
 2. 在 Lightroom Classic 打开 **文件 → 增效工具管理器 → 添加**，选中该文件夹。内置选片台与渲染器面向 macOS 12 及以上版本，支持 Apple Silicon 和 Intel。二进制使用本地临时签名，尚未经过 Apple 公证。
 3. 选中一张或多张照片，打开 **文件 → 增效工具额外信息 → 胶片冲印…**。四宫格显示 Lightroom 当前版本和 A、B、C 三组配方。可同步放大查看细节，再勾选要输出的版本。批量冲印共用三组配方，每张照片可独立指定输出哪几组。
 4. 输出 **8 位 sRGB JPEG** 或 **16 位 Display P3 TIFF**。成片作为独立文件加入 Lightroom 目录。冲印在本地完成。
