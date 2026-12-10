@@ -1,0 +1,92 @@
+id	name	family	contrast	saturation	warmth	green	black	grain	halo	paper	warmRange	greenRange
+AO10	Agfa Optima 100	negative	0.99	1.04	0.010	0.006	0.008	20	8	gloss	3	6
+AO20	Agfa Optima 200	negative	1.02	1.02	0.012	0.004	0.010	29	9	gloss	4	5
+AO40	Agfa Optima 400	negative	1.05	0.98	0.018	0.002	0.012	40	11	gloss	5	4
+AP16	Agfa Portrait 160	negative	0.89	0.88	0.022	-0.005	0.014	23	8	matte	6	-3
+AU10	Agfa Ultra 100	negative	1.14	1.31	0.020	0.005	0.005	22	9	gloss	-4	12
+AV10	Agfa Vista 100	negative	1.04	1.14	0.021	0.002	0.006	25	10	gloss	6	8
+AV20	Agfa Vista 200	negative	1.05	1.12	0.027	0.003	0.008	32	12	gloss	7	7
+AV40	Agfa Vista 400	negative	1.07	1.10	0.029	0.005	0.010	43	14	gloss	8	6
+AV80	Agfa Vista 800	negative	1.10	1.04	0.032	0.006	0.012	59	16	gloss	9	5
+C800	CineStill 800T	negative	1.07	1.03	-0.048	-0.009	0.010	57	85	gloss	-7	-10
+C200	Fujifilm C200	negative	1.02	1.06	-0.014	0.018	0.008	33	9	gloss	-4	11
+F200	Fujifilm 200	negative	1.04	1.05	0.008	0.010	0.008	30	10	gloss	4	7
+NA16	Fujifilm Natura 1600	negative	0.95	0.99	-0.012	0.012	0.017	69	18	matte	-5	5
+FS16	Fujifilm Pro 160S	negative	0.88	0.94	-0.008	0.009	0.010	21	6	matte	1	3
+H400	Fujifilm Pro 400H	negative	0.92	0.91	-0.017	0.019	0.013	32	9	matte	-3	7
+FZ80	Fujifilm Pro 800Z	negative	0.95	1.01	0.009	0.013	0.015	49	13	matte	1	6
+SP40	Fujifilm Superia Premium 400	negative	1.06	1.11	0.012	0.013	0.009	38	10	gloss	4	9
+RE10	Fujifilm Superia Reala	negative	0.97	1.05	-0.009	0.006	0.006	17	7	gloss	-2	6
+S400	Fujifilm Superia X-TRA 400	negative	1.08	1.14	-0.012	0.023	0.009	42	12	gloss	-5	12
+PH20	Harman Phoenix 200	negative	1.28	1.26	0.060	-0.025	0.008	51	67	gloss	14	-14
+BWCN	Kodak BW400CN	bw	0.92	0	0.025	0.014	0.010	27	8	silver	0	0
+EK10	Kodak Ektar 100	negative	1.16	1.25	0.019	-0.004	0.004	13	8	gloss	12	8
+EC20	Kodak Elite Color 200	negative	1.08	1.14	0.019	0.001	0.007	27	10	gloss	7	5
+EC40	Kodak Elite Color 400	negative	1.10	1.11	0.024	-0.002	0.009	35	12	gloss	8	4
+CP20	Kodak ColorPlus 200	negative	1.08	1.09	0.042	-0.005	0.010	37	12	gloss	10	-2
+G200	Kodak Gold 200	negative	1.04	1.12	0.048	0.004	0.009	31	13	gloss	12	1
+P160	Kodak Portra 160	negative	0.93	0.94	0.019	-0.004	0.008	17	7	matte	4	-3
+P1NC	Kodak Portra 160NC	negative	0.88	0.88	0.016	-0.003	0.012	19	6	matte	3	-4
+P1VC	Kodak Portra 160VC	negative	1.01	1.08	0.022	-0.005	0.008	20	8	gloss	7	2
+P400	Kodak Portra 400	negative	0.96	0.98	0.026	-0.006	0.011	31	10	matte	5	-2
+PBW4	Kodak Portra 400BW	bw	0.89	0	0.038	0.021	0.014	29	8	silver	0	0
+P4NC	Kodak Portra 400NC	negative	0.90	0.90	0.022	-0.004	0.014	33	8	matte	4	-3
+P4VC	Kodak Portra 400VC	negative	1.04	1.12	0.028	-0.007	0.009	35	11	gloss	8	3
+P800	Kodak Portra 800	negative	1.00	1.03	0.034	-0.009	0.014	48	14	matte	7	-2
+RG10	Kodak Royal Gold 100	negative	1.05	1.10	0.039	0.003	0.006	22	9	gloss	10	2
+RG40	Kodak Royal Gold 400	negative	1.06	1.09	0.043	0.002	0.008	39	13	gloss	11	2
+RG1K	Kodak Royal Gold 1000	negative	1.09	1.05	0.049	0.001	0.014	61	17	gloss	12	1
+T4CN	Kodak T400 CN	bw	0.97	0	0.031	0.009	0.011	32	9	silver	0	0
+U400	Kodak UltraMax 400	negative	1.10	1.16	0.035	0.001	0.008	42	13	gloss	10	6
+KC40	Konica Centuria Super 400	negative	1.06	1.11	-0.019	0.006	0.009	41	12	gloss	-4	7
+KC16	Konica Centuria Super 1600	negative	1.12	1.06	-0.026	0.008	0.016	73	22	gloss	-6	8
+KI05	Konica Impresa 50	negative	0.94	1.02	-0.006	0.003	0.005	14	6	matte	1	2
+KP16	Konica Pro 160	negative	0.91	0.96	0.002	-0.002	0.010	22	7	matte	3	0
+LSN1	Latent still negative 01	negative	1.00	1.00	0.006	0.000	0.008	28	10	gloss	2	1
+LC40	Lucky C400	negative	1.13	1.13	0.031	-0.016	0.012	47	18	gloss	11	9
+EV16	Fujifilm ETERNA Vivid 160	cine	1.08	1.15	-0.010	0.011	0.010	24	12	cinema	-3	10
+F250	Fujifilm F-250	cine	0.96	0.94	-0.018	0.009	0.014	33	14	cinema	-2	3
+V2X5	Kodak Vision2 Expr 500T	cine	0.88	0.91	-0.034	-0.005	0.020	43	22	cinema	1	-4
+D050	Kodak Vision3 50D	cine	0.95	1.02	0.006	0.002	0.008	14	9	cinema	3	3
+T200	Kodak Vision3 200T	cine	0.94	0.98	-0.029	-0.003	0.012	24	14	cinema	0	-3
+D250	Kodak Vision3 250D	cine	0.96	1.01	0.012	0.001	0.012	30	15	cinema	4	3
+T500	Kodak Vision3 500T	cine	0.95	0.96	-0.039	-0.006	0.015	45	20	cinema	-2	-4
+VE20	Kodak Verita 200D	cine	1.01	1.04	0.014	0.003	0.011	27	12	cinema	4	1
+LCN1	Latent cinema negative 01	cine	0.98	0.99	0.000	-0.002	0.013	33	17	cinema	1	0
+A100	Fujifilm Astia 100F	slide	1.03	0.98	0.004	-0.003	0.004	17	5	lightbox	2	-1
+F100	Fujifilm Provia 100F	slide	1.12	1.07	-0.009	0.003	0.003	15	5	lightbox	-1	5
+F400	Fujifilm Provia 400X	slide	1.10	1.08	-0.012	0.004	0.005	31	7	lightbox	-2	6
+V050	Fujifilm Velvia 50	slide	1.30	1.38	0.012	0.011	0.002	15	6	lightbox	8	15
+V100	Fujifilm Velvia 100	slide	1.25	1.31	-0.002	0.014	0.003	18	7	lightbox	5	13
+E064	Kodak Ektachrome 64	slide	1.13	1.04	0.006	-0.002	0.004	20	6	lightbox	4	-1
+E64T	Kodak Ektachrome 64T	slide	1.12	1.03	-0.038	-0.003	0.004	19	6	lightbox	-3	0
+E10P	Kodak Ektachrome 100 Plus	slide	1.16	1.13	0.017	-0.005	0.004	21	7	lightbox	7	3
+E16T	Kodak Ektachrome 160T	slide	1.14	1.05	-0.041	-0.004	0.005	26	8	lightbox	-4	0
+E32T	Kodak Ektachrome 320T	slide	1.17	1.04	-0.045	-0.006	0.006	36	9	lightbox	-5	-1
+E40X	Kodak Ektachrome 400X	slide	1.20	1.15	0.008	-0.009	0.006	37	10	lightbox	6	4
+E100	Kodak Ektachrome E100	slide	1.13	1.04	-0.004	0.000	0.003	16	5	lightbox	-1	2
+E10G	Kodak Ektachrome E100G	slide	1.12	1.06	0.002	0.001	0.003	17	6	lightbox	1	2
+E1VS	Kodak Ektachrome E100VS	slide	1.26	1.30	0.023	-0.007	0.003	21	7	lightbox	10	9
+E200	Kodak Ektachrome E200	slide	1.15	1.08	0.009	-0.005	0.005	26	7	lightbox	3	3
+EP16	Kodak Ektachrome P1600	slide	1.23	1.09	-0.011	-0.009	0.010	54	12	projector	-3	2
+EL10	Kodak Elite Chrome 100	slide	1.13	1.09	0.011	-0.002	0.004	19	6	lightbox	4	3
+EL40	Kodak Elite Chrome 400	slide	1.17	1.10	0.014	-0.004	0.007	36	9	lightbox	5	4
+EX10	Kodak Elite Chrome Extra Color 100	slide	1.24	1.27	0.020	-0.005	0.004	22	8	lightbox	8	8
+K025	Kodachrome 25	slide	1.20	1.14	0.030	-0.008	0.002	12	5	projector	9	-4
+K064	Kodachrome 64	slide	1.18	1.11	0.025	-0.007	0.003	19	6	projector	8	-3
+K200	Kodachrome 200	slide	1.21	1.08	0.021	-0.008	0.006	34	8	projector	7	-2
+LSL1	Latent slide 01	slide	1.15	1.08	0.000	0.000	0.004	20	7	lightbox	2	3
+AC10	Fujifilm Acros II	bw	1.05	0	-0.010	0.022	0.004	13	4	silver	0	0
+DL10	Ilford Delta 100	bw	1.08	0	0.012	0.018	0.005	18	6	silver	0	0
+DL40	Ilford Delta 400	bw	1.05	0	0.016	0.020	0.008	35	8	silver	0	0
+DL32	Ilford Delta 3200	bw	1.14	0	0.019	0.018	0.018	80	15	silver	0	0
+FP4P	Ilford FP4 Plus	bw	1.04	0	0.022	0.012	0.009	25	7	silver	0	0
+HP5P	Ilford HP5 Plus	bw	1.00	0	0.024	0.015	0.016	48	11	silver	0	0
+PANF	Ilford Pan F Plus	bw	1.18	0	0.018	0.010	0.004	14	5	silver	0	0
+PX12	Kodak Plus-X 125	bw	1.07	0	0.034	0.008	0.009	27	7	silver	0	0
+TM10	Kodak T-MAX 100	bw	1.10	0	0.020	0.005	0.004	14	5	silver	0	0
+TM40	Kodak T-MAX 400	bw	1.07	0	0.023	0.006	0.007	30	7	silver	0	0
+TMP3	Kodak T-MAX P3200	bw	1.12	0	0.028	0.007	0.017	73	14	silver	0	0
+TX32	Kodak Tri-X 320	bw	1.13	0	0.034	0.008	0.011	41	10	fiber	0	0
+X400	Kodak Tri-X 400	bw	1.17	0	0.034	0.012	0.013	51	11	silver	0	0
+LBW1	Latent black and white 01	bw	1.07	0	0.012	0.015	0.008	38	9	silver	0	0

@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+AnfangChrome.lrplugin/film-render
+AnfangChrome.lrplugin/AnfangChrome Studio.app/
+dist/
