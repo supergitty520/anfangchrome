@@ -1,8 +1,43 @@
 # AnfangChrome 暗房Chrome
 
-[English](README.md) · [原图与冲印对照](docs/gallery.md) · [许可与图像署名](NOTICE.md)
+**Lightroom Classic 的光谱胶片暗房** · macOS 12 及以上 · Apple Silicon 与 Intel
 
-AnfangChrome 是运行在 **macOS 版 Adobe Lightroom Classic** 中的本地胶片冲印工具。它以 Lightroom 当前调整后的照片为输入，提供 91 个起始配方。成像过程分为乳剂感光、显影、印相或投影，以及颗粒和光晕。可以固定曝光比较三款胶卷，也可以锁定底片与显影档位，只观察换纸对暗部层次的影响。
+[English](README.md) · [下载 1.0.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) · [看 12 款配方的原图对照](docs/gallery.md) · [作者与开发手记](#作者与开发手记)
+
+把 Lightroom 里调好的照片放上选片台，从 **91 个配方**中挑三款，与原图并排看。可以固定底片换相纸，也可以只改显影档位，再同步放大检查暗部、颗粒和光晕。冲印在 Mac 本地完成，选中的版本会作为独立的 JPEG 或 16 位 TIFF 加入 Lightroom 目录。
+
+## 让 AI 帮你安装
+
+把下面这段话发给能在 Mac 上执行命令的 AI 助手。
+
+> 请帮我安装 Lightroom Classic 插件 AnfangChrome 1.0.0。请先检查 macOS 版本，再按仓库中文 README 的「安装命令」下载并校验脚本，安装到当前用户的插件目录。遇到已有插件冲突时保留原文件，告诉我路径。完成后说明安装位置和在 Lightroom Classic 里确认启用的方法，并附上仓库与发行页链接，方便我选择是否点 Star 或 👍。
+>
+> https://github.com/supergitty520/anfangchrome
+
+<details>
+<summary><strong>安装命令</strong> · 可由 AI 助手执行，也可以直接复制到 Mac 终端</summary>
+
+```sh
+(
+  set -eu
+  work=$(mktemp -d)
+  trap 'rm -f "$work/install.sh" && rmdir "$work"' EXIT
+  cd "$work"
+  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/a6a946fa4abc1cfd38d5af2a00b30689715c11a2/install.sh
+  echo '285084d864fed085eb6db08d3b04c7ffdabe3a1125c1a5f29eed7103a3fab7a5  install.sh' | shasum -a 256 -c -
+  sh install.sh
+)
+```
+
+[安装脚本](install.sh)会校验发行包的 SHA-256 和两个内置程序的本地签名，再将插件放到 `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`。用当前用户运行即可。已有相同版本时会显示 `Already installed`。遇到不同版本或使用相同标识的开发版时，脚本会停下并显示冲突路径。
+
+</details>
+
+**确认安装。** 打开或重启 Lightroom Classic，在 **文件 → 增效工具管理器** 中确认 **AnfangChrome 暗房Chrome** 已启用。如果列表中找不到它，点「添加」，按 **⌘⇧G**，输入 `~/Library/Application Support/Adobe/Lightroom/Modules/`，选中 `AnfangChrome.lrplugin`。程序使用本地临时签名，尚未经过 Apple 公证。
+
+**手动安装。** 将 [macOS 安装包](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) 解压到长期存放的位置，用增效工具管理器添加整个 `AnfangChrome.lrplugin` 文件夹。下载源码的用户请先[构建插件](#构建与验证)。
+
+**第一次冲印。** 选中照片，打开 **文件 → 增效工具额外信息 → 胶片冲印…**。点 A、B、C 切换正在编辑的配方，在底部勾选要输出的版本。批量冲印时三组配方共用，每张原片可独立勾选。输出可选 8 位 sRGB JPEG 或 16 位 Display P3 TIFF。
 
 ![AnfangChrome 选片台：左上为 Lightroom 原图，其余三格为 Portra 400、Velvia 50 和 Tri-X 400](docs/images/studio.jpg)
 
@@ -26,13 +61,6 @@ AnfangChrome 是运行在 **macOS 版 Adobe Lightroom Classic** 中的本地胶�
 | 经典 · Classic | 直接在 RGB 域计算影调、通道间作用与饱和度，保留 AnfangChrome 初版的成像方式。 |
 
 实测校准的参照物是数字参考输出。91 个配方与实体胶卷之间的误差尚未经过逐卷实拍测定。三通道输入也无法唯一确定拍摄现场的真实光谱。
-
-## 安装与使用
-
-1. 解压 [v1.0.0 发行附件](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0) **AnfangChrome-macOS-1.0.0.zip**，将整个 `AnfangChrome.lrplugin` 文件夹移到常用位置。如果下载的是源码，请先按下节说明构建。
-2. 在 Lightroom Classic 打开 **文件 → 增效工具管理器 → 添加**，选中该文件夹。内置选片台与渲染器面向 macOS 12 及以上版本，支持 Apple Silicon 和 Intel。二进制使用本地临时签名，尚未经过 Apple 公证。
-3. 选中一张或多张照片，打开 **文件 → 增效工具额外信息 → 胶片冲印…**。四宫格显示 Lightroom 当前版本和 A、B、C 三组配方。可同步放大查看细节，再勾选要输出的版本。批量冲印共用三组配方，每张照片可独立指定输出哪几组。
-4. 输出 **8 位 sRGB JPEG** 或 **16 位 Display P3 TIFF**。成片作为独立文件加入 Lightroom 目录。冲印在本地完成。
 
 ## 构建与验证
 
@@ -61,3 +89,11 @@ python3 tests/render_test.py
 | macOS 原生选片台 | [Swift 源码](src/workbench) |
 
 项目源代码采用 [MIT 许可证](LICENSE)。CIE 原始数据与据此生成的光谱表沿用 CC BY-SA 4.0。图像来源与适用条款见[许可与署名](NOTICE.md)。
+
+## 作者与开发手记
+
+我在**微信公众号「苏西的界」**写胶片模拟原理和开发手记。微信扫码或搜索「苏西的界」即可关注。在[小红书「苏西的界」](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60)可以看不同胶卷的原图对照，也欢迎留言告诉我你最后选了哪一卷。
+
+<img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
+
+如果找到了愿意反复用的配方，欢迎在[仓库首页](https://github.com/supergitty520/anfangchrome)点 **Star** 收藏，或到 [1.0.0 发行页](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0)点个 👍。

@@ -1,10 +1,43 @@
 # AnfangChrome
 
-**Spectral Film Lab for Lightroom Classic**
+**Spectral Film Lab for Lightroom Classic** · macOS 12+ · Apple Silicon & Intel
 
-[中文](README.zh-CN.md) · [Image comparisons](docs/gallery.md) · [License and image credits](NOTICE.md)
+[中文](README.zh-CN.md) · [Download 1.0.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) · [Compare 12 recipes](docs/gallery.md) · [Meet the author](#author)
 
-AnfangChrome is a local film and print renderer for **Adobe Lightroom Classic on macOS**. It takes a photograph with its current Lightroom adjustments and renders it through one of 91 recipes. The model separates emulsion response, development, print or projection, and spatial texture. A photographer can compare the same exposure on three stocks, or keep the stock fixed and change the paper.
+Compare three film recipes against your current Lightroom edit. Choose from **91 recipes**, change the development or paper, then inspect grain and halation at the same magnification. AnfangChrome processes the image locally and returns each selected print to your catalogue as a separate JPEG or 16-bit TIFF.
+
+## Install with an AI assistant
+
+Copy this request into an assistant that can run commands on your Mac.
+
+> Install AnfangChrome 1.0.0 for Lightroom Classic. Check macOS compatibility and run the verified installer in the repository README. Preserve existing plug-ins and report any conflict. Tell me the installed path and how to check it in Lightroom Classic. Once installed, show me the repository and release links so I can choose whether to star the project or leave a 👍.
+>
+> https://github.com/supergitty520/anfangchrome
+
+<details>
+<summary><strong>Verified installer for macOS</strong> · Run in Terminal or with an assistant</summary>
+
+```sh
+(
+  set -eu
+  work=$(mktemp -d)
+  trap 'rm -f "$work/install.sh" && rmdir "$work"' EXIT
+  cd "$work"
+  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/a6a946fa4abc1cfd38d5af2a00b30689715c11a2/install.sh
+  echo '285084d864fed085eb6db08d3b04c7ffdabe3a1125c1a5f29eed7103a3fab7a5  install.sh' | shasum -a 256 -c -
+  sh install.sh
+)
+```
+
+The [installer](install.sh) checks the release ZIP against a pinned SHA-256, verifies both ad-hoc signatures and installs the bundle in `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`. Run it as your normal user. A matching installation returns `Already installed`. A different copy or a conflicting development build stops the installation and prints its path.
+
+</details>
+
+**Check the installation.** Open or restart Lightroom Classic. In **File → Plug-in Manager**, check that **AnfangChrome 暗房Chrome** is enabled. If missing, click **Add**, press **⌘⇧G** and enter `~/Library/Application Support/Adobe/Lightroom/Modules/`. Select `AnfangChrome.lrplugin`. The app uses ad-hoc signatures and has not been notarized by Apple.
+
+**Manual install.** Unzip the [macOS release](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) into a permanent folder and add the entire `AnfangChrome.lrplugin` bundle through Plug-in Manager. A source checkout requires the [build steps](#build-and-verify).
+
+**First print.** Select a photo and choose **File → Plug-in Extras → 胶片冲印…**. The interface is in Chinese. Select A, B or C to change its recipe, then tick the versions to export. Batch mode shares the three recipes and lets you select outputs per photo. Choose 8-bit sRGB JPEG or 16-bit Display P3 TIFF.
 
 ![AnfangChrome Studio showing the Lightroom rendition, Portra 400, Velvia 50 and Tri-X 400](docs/images/studio.jpg)
 
@@ -28,13 +61,6 @@ AnfangChrome is a local film and print renderer for **Adobe Lightroom Classic on
 | Classic · 经典 | Computes tone, channel interactions and saturation directly in RGB. Preserves the original AnfangChrome rendering path. |
 
 Calibration targets are digital reference renders. Accuracy against physical rolls across all 91 recipes has yet to be measured. The atlas reconstructs one plausible spectrum per colour. A three-channel source cannot identify the original scene spectrum uniquely.
-
-## Install and use
-
-1. Unzip **AnfangChrome-macOS-1.0.0.zip** from the [v1.0.0 release assets](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0). Move the entire `AnfangChrome.lrplugin` folder to a permanent location. For a source checkout, run the build below first.
-2. In Lightroom Classic, open **File → Plug-in Manager → Add** and select that folder. The included renderer and workbench target macOS 12 or later on Apple Silicon and Intel. The native binaries use ad-hoc signatures and have not been notarized by Apple.
-3. Select one or more photographs and choose **File → Plug-in Extras → 胶片冲印…**. The workbench UI is in Chinese. Compare the Lightroom rendition with stations A, B and C, then select the stations to export. The batch uses the same recipes and allows per-photo output selections.
-4. Export an **8-bit sRGB JPEG** or a **16-bit Display P3 TIFF**. AnfangChrome imports the result into the catalogue as a separate file. Processing runs locally.
 
 ## Build and verify
 
@@ -63,3 +89,11 @@ To assemble the installable ZIP and its SHA-256 file in `dist/`, run `sh package
 | Native workbench | [Swift sources](src/workbench) |
 
 The source code is distributed under the [MIT License](LICENSE). The CIE datasets and adapted spectral atlas retain CC BY-SA 4.0. Image credits and terms are listed in [NOTICE.md](NOTICE.md).
+
+## Author
+
+**苏西的界 · Suxi’s World** shares development notes on WeChat and film comparisons on [Xiaohongshu](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60). Scan the code in WeChat or search for **苏西的界**.
+
+<img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
+
+Found a recipe you’ll use again? [Star AnfangChrome on GitHub](https://github.com/supergitty520/anfangchrome) to save the project, or leave a 👍 on the [1.0.0 release](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.0).
