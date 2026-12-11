@@ -29,7 +29,7 @@
 )
 ```
 
-[安装脚本](install.sh)会校验发行包的 SHA-256 和两个内置程序的本地签名，再将插件放到 `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`。用当前用户运行即可。已有相同版本时会显示 `Already installed`。遇到不同版本或使用相同标识的开发版时，脚本会停下并显示冲突路径。
+[安装脚本](install.sh)会校验发行包的 SHA-256 和两个内置程序的本地签名，再将插件放到 `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`。用当前用户运行即可。已安装的副本与发行包一致时会显示 `Already installed`。如果目标位置有不同的副本，或插件目录中有其他副本使用同一 Lightroom 标识，脚本会保留原文件，停止安装并显示冲突路径。
 
 </details>
 

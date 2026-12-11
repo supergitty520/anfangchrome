@@ -29,7 +29,7 @@ Copy this request into an assistant that can run commands on your Mac.
 )
 ```
 
-The [installer](install.sh) checks the release ZIP against a pinned SHA-256, verifies both ad-hoc signatures and installs the bundle in `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`. Run it as your normal user. A matching installation returns `Already installed`. A different copy or a conflicting development build stops the installation and prints its path.
+The [installer](install.sh) checks the release ZIP against a pinned SHA-256, verifies both ad-hoc signatures and installs the bundle in `~/Library/Application Support/Adobe/Lightroom/Modules/AnfangChrome.lrplugin`. Run it as your normal user. A matching installation returns `Already installed`. If the destination contains a different copy or another plug-in in the Modules folders uses the same Lightroom ID, the installer preserves the existing files, stops and reports the conflicting path.
 
 </details>
 
