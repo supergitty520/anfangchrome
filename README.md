@@ -2,6 +2,8 @@
 
 **Spectral Film Lab for Lightroom Classic** · macOS 12+ · Apple Silicon & Intel
 
+By Suxi · [Suxi’s World (English)](https://suxiworld.com/) · [苏西的界（中文）](https://blog.suxidejie.com/)
+
 [中文](README.zh-CN.md) · [Download 1.0.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) · [Compare 12 recipes](docs/gallery.md) · [Meet the author](#author)
 
 Compare three film recipes against your current Lightroom edit. Choose from **91 recipes**, change the development or paper, then inspect grain and halation at the same magnification. AnfangChrome processes the image locally and returns each selected print to your catalogue as a separate JPEG or 16-bit TIFF.
@@ -92,7 +94,9 @@ The source code is distributed under the [MIT License](LICENSE). The CIE dataset
 
 ## Author
 
-**苏西的界 · Suxi’s World** shares development notes on WeChat and film comparisons on [Xiaohongshu](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60). Scan the code in WeChat or search for **苏西的界**.
+Read Suxi’s writing in English at [Suxi’s World](https://suxiworld.com/) or in Chinese at [苏西的界](https://blog.suxidejie.com/).
+
+For development notes, scan the code in WeChat or search for **苏西的界**. Explore side-by-side film comparisons on [Xiaohongshu](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60).
 
 <img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
 

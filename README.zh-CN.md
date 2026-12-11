@@ -2,6 +2,8 @@
 
 **Lightroom Classic 的光谱胶片暗房** · macOS 12 及以上 · Apple Silicon 与 Intel
 
+作者苏西 · [苏西的界（中文主页）](https://blog.suxidejie.com/) · [Suxi’s World（英文主页）](https://suxiworld.com/)
+
 [English](README.md) · [下载 1.0.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.0/AnfangChrome-macOS-1.0.0.zip) · [看 12 款配方的原图对照](docs/gallery.md) · [作者与开发手记](#作者与开发手记)
 
 把 Lightroom 里调好的照片放上选片台，从 **91 个配方**中挑三款，与原图并排看。可以固定底片换相纸，也可以只改显影档位，再同步放大检查暗部、颗粒和光晕。冲印在 Mac 本地完成，选中的版本会作为独立的 JPEG 或 16 位 TIFF 加入 Lightroom 目录。
@@ -92,7 +94,9 @@ python3 tests/render_test.py
 
 ## 作者与开发手记
 
-我在**微信公众号「苏西的界」**写胶片模拟原理和开发手记。微信扫码或搜索「苏西的界」即可关注。在[小红书「苏西的界」](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60)可以看不同胶卷的原图对照，也欢迎留言告诉我你最后选了哪一卷。
+苏西的文章可以在中文主页[「苏西的界」](https://blog.suxidejie.com/)和英文主页 [Suxi’s World](https://suxiworld.com/) 阅读。
+
+微信公众号**「苏西的界」**分享胶片模拟原理和开发手记，扫码或搜索即可关注。[小红书「苏西的界」](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60)有不同胶卷的原图对照，欢迎留言说说你最后选了哪一卷。
 
 <img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
 
