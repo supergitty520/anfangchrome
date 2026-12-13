@@ -16,12 +16,12 @@ AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模
 
 ## 第一辑 · 经典胶片
 
-| 类型 | 胶卷配方 | 比较时看哪里 |
+| 类型 | 胶卷配方 | 重点特色 |
 | --- | --- | --- |
-| 彩色负片 | Kodak Portra 400、Gold 200、Ektar 100、Fujifilm Pro 400H | 肤色过渡、红绿关系与浅色阴影 |
-| 反转片 | Fujifilm Velvia 50、Provia 100F、Astia 100F、Kodak Ektachrome E100 | 绿色饱和度、白色织物与天空的层次 |
-| 黑白负片 | Kodak Tri-X 400、Ilford HP5 Plus | 中灰颗粒与深色织物的纹理 |
-| 电影负片 | Kodak Vision3 50D、500T | 日光与钨丝灯下的冷暖关系和高光过渡 |
+| 彩色负片 | Kodak Portra 400、Gold 200、Ektar 100、Fujifilm Pro 400H | Portra 的柔和肤色、Gold 的暖调、Ektar 的鲜明红蓝与 Pro 400H 的青绿层次 |
+| 反转片 | Fujifilm Velvia 50、Provia 100F、Astia 100F、Kodak Ektachrome E100 | Velvia 的浓郁色彩、Provia 的均衡色调、Astia 的柔和反差与 E100 的细腻颗粒 |
+| 黑白负片 | Kodak Tri-X 400、Ilford HP5 Plus | Tri-X 的鲜明颗粒与强烈反差，HP5 Plus 的丰富中间调与暗部层次 |
+| 电影负片 | Kodak Vision3 50D、500T | 50D 的细颗粒与日光高光过渡，500T 在混合光下的冷暖分离 |
 
 **第一次试印**　选一张照片，把 A、B、C 都设为 Portra 400，固定显影档位、颗粒和光晕，在「实测优先」模式下分别选择 Endura Premier、Portra Endura 和 Crystal Archive Type II。同步放大四格，观察同一片阴影落在三张相纸上的差别。
 

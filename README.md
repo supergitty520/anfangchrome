@@ -16,12 +16,12 @@ Print the same negative on different papers to compare colour and contrast. Hold
 
 ## Collection 01 · The Essentials
 
-| Film type | Recipes | What to compare |
+| Film type | Recipes | Key characteristics |
 | --- | --- | --- |
-| Colour negative | Kodak Portra 400, Gold 200, Ektar 100, Fujifilm Pro 400H | Skin tones, red–green separation and open shadows |
-| Slide | Fujifilm Velvia 50, Provia 100F, Astia 100F, Kodak Ektachrome E100 | Foliage, white fabric and gradation in the sky |
-| Black and white | Kodak Tri-X 400, Ilford HP5 Plus | Midtone grain and texture in dark fabric |
-| Motion picture | Kodak Vision3 50D, 500T | Daylight, tungsten and the transition into highlights |
+| Colour negative | Kodak Portra 400, Gold 200, Ektar 100, Fujifilm Pro 400H | Soft skin tones in Portra, warm hues in Gold, vivid reds and blues in Ektar, and subtle blue-greens in Pro 400H |
+| Slide | Fujifilm Velvia 50, Provia 100F, Astia 100F, Kodak Ektachrome E100 | Rich colour in Velvia, balanced tones in Provia, gentle contrast in Astia and fine grain in E100 |
+| Black and white | Kodak Tri-X 400, Ilford HP5 Plus | Pronounced grain and contrast in Tri-X, rich midtones and shadow detail in HP5 Plus |
+| Motion picture | Kodak Vision3 50D, 500T | Fine grain and smooth daylight highlights in 50D, distinct warm and cool tones under mixed lighting in 500T |
 
 **Try a paper comparison.** Start with Portra 400 in all three slots. In Matched mode, keep development, grain and halation fixed. Choose Endura Premier, Portra Endura and Crystal Archive Type II, one per slot. Zoom in on the same shadow across all four panes to see how the papers separate adjacent tones.
 
