@@ -1,0 +1,66 @@
+H400	ep	Endura Premier	0	-
+H400	ee	Ektacolor Edge	0	-
+H400	em	Endura Premier Metallic	0	-
+H400	pe	Portra Endura	0	-
+H400	se	Supra Endura	0	-
+H400	ue	Ultra Endura	0	-
+H400	et	Endura Transparency	0	-
+H400	ag	Agfacolor Type 12	0	-
+H400	cs	Crystal Archive Supreme	0	-
+H400	ct	Crystal Archive Type II	1	0
+EK10	ep	Endura Premier	1	0
+EK10	ee	Ektacolor Edge	0	-
+EK10	em	Endura Premier Metallic	0	-
+EK10	pe	Portra Endura	0	-
+EK10	se	Supra Endura	0	-
+EK10	ue	Ultra Endura	0	-
+EK10	et	Endura Transparency	0	-
+EK10	ag	Agfacolor Type 12	0	-
+EK10	cs	Crystal Archive Supreme	0	-
+EK10	ct	Crystal Archive Type II	0	-
+G200	ep	Endura Premier	0	0,1
+G200	ee	Ektacolor Edge	1	-1,0,1
+G200	em	Endura Premier Metallic	0	-
+G200	pe	Portra Endura	0	-
+G200	se	Supra Endura	0	-
+G200	ue	Ultra Endura	0	-
+G200	et	Endura Transparency	0	-
+G200	ag	Agfacolor Type 12	0	-
+G200	cs	Crystal Archive Supreme	0	-
+G200	ct	Crystal Archive Type II	0	-
+P400	ep	Endura Premier	1	-2,-1,0,1,2
+P400	ee	Ektacolor Edge	0	0
+P400	em	Endura Premier Metallic	0	0
+P400	pe	Portra Endura	0	0
+P400	se	Supra Endura	0	0
+P400	ue	Ultra Endura	0	0
+P400	et	Endura Transparency	0	0
+P400	ag	Agfacolor Type 12	0	0
+P400	cs	Crystal Archive Supreme	0	0
+P400	ct	Crystal Archive Type II	0	0
+D050	kd	Kodak 2383 Print	1	0
+D050	kp	Kodak 2393 Premier Print	0	-
+D050	ac	Agfa CP30 Print	0	-
+D050	fe	Fuji ETERNA-CP Print	0	-
+T500	kd	Kodak 2383 Print	1	-1,0,1
+T500	kp	Kodak 2393 Premier Print	0	-
+T500	ac	Agfa CP30 Print	0	-
+T500	fe	Fuji ETERNA-CP Print	0	0,1
+A100	lb	Light box	1	0
+A100	pj	Projector	0	-
+A100	ra	Ektachrome Radiance III	0	-
+F100	lb	Light box	1	0
+F100	pj	Projector	0	-
+F100	ra	Ektachrome Radiance III	0	-
+V050	lb	Light box	1	-1,0,1
+V050	pj	Projector	0	-
+V050	ra	Ektachrome Radiance III	0	0
+E100	lb	Light box	1	-2,-1,0,1,2
+E100	pj	Projector	0	0
+E100	ra	Ektachrome Radiance III	0	0,1
+HP5P	rc	Ilford Multigrade IV RC	1	-1,0,1
+HP5P	fb	Ilford Multigrade FB Classic	0	-
+HP5P	wt	Ilford Multigrade FB Warmtone	0	-1,0
+X400	rc	Ilford Multigrade IV RC	1	-2,-1,0,1,2
+X400	fb	Ilford Multigrade FB Classic	0	0
+X400	wt	Ilford Multigrade FB Warmtone	0	0

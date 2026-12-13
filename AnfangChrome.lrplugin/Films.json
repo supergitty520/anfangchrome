@@ -1,0 +1,161 @@
+{
+ "H400": {
+  "iso": "ISO 400",
+  "process": "C-41",
+  "summary": "Fujifilm Pro 400H · ISO 400\n绿色和青色较有辨识度，肤色与亮部衔接平缓。\n在公园婚礼或白墙前的人像上与 Portra 400 并排比较，留意阴影里的偏绿。",
+  "history": "富士专业人像彩负家族中的通用高速卷，延续了婚礼、外景人像和混合光照拍摄的需求。",
+  "look": "绿色和青色较有辨识度，肤色与亮部衔接平缓。",
+  "usage": "在公园婚礼或白墙前的人像上与 Portra 400 并排比较，留意阴影里的偏绿。",
+  "proof": "默认介质为 Crystal Archive Type II，颗粒 32，光晕 9。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 15、135、219 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://asset.fujifilm.com/www/us/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+  ]
+ },
+ "EK10": {
+  "iso": "ISO 100",
+  "process": "C-41",
+  "summary": "Kodak Ektar 100 · ISO 100\n鲜红和蓝色表现突出，轮廓干净，肤色容易偏红。\n适合山海、汽车与彩色建筑，检查日落时红色是否还有层次。",
+  "history": "现代 Ektar 100 重新启用了柯达的 Ektar 名称，面向希望兼得细颗粒和浓郁色彩的静态摄影。",
+  "look": "鲜红和蓝色表现突出，轮廓干净，肤色容易偏红。",
+  "usage": "适合山海、汽车与彩色建筑，检查日落时红色是否还有层次。",
+  "proof": "默认介质为 Endura Premier，颗粒 13，光晕 8。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 12、137、225 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://www.kodakprofessional.com/photographers/resources"
+  ]
+ },
+ "G200": {
+  "iso": "ISO 200",
+  "process": "C-41",
+  "summary": "Kodak Gold 200 · ISO 200\n黄、橙与暖肤色有分量，蓝色提供冷暖对照，颗粒清楚可见。\n傍晚旅行和家庭合影优先试这卷，暖光下留意皮肤与木墙会不会混在一起。",
+  "history": "Gold 系列与大众彩色扩印店和家庭相册紧密相连。200 速在日光快照和闪光灯室内照之间取得平衡。",
+  "look": "黄、橙与暖肤色有分量，蓝色提供冷暖对照，颗粒清楚可见。",
+  "usage": "傍晚旅行和家庭合影优先试这卷，暖光下留意皮肤与木墙会不会混在一起。",
+  "proof": "默认介质为 Ektacolor Edge，颗粒 31，光晕 13。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 24、133、217 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://www.kodakprofessional.com/photographers/resources"
+  ]
+ },
+ "P400": {
+  "iso": "ISO 400",
+  "process": "C-41",
+  "summary": "Kodak Portra 400 · ISO 400\n肤色平顺，受光脸颊到阴影的过渡柔和。红色与绿色保持区分，颗粒适中。\n先看人脸，再看白衬衫和窗外亮部。婚礼、旅行纪实和环境肖像都值得以这卷作基准。",
+  "history": "Portra 最初为专业人像与婚礼摄影设计。新版 400 将过去 NC 和 VC 分支合并，兼顾扫描、放大与现场光工作。",
+  "look": "肤色平顺，受光脸颊到阴影的过渡柔和。红色与绿色保持区分，颗粒适中。",
+  "usage": "先看人脸，再看白衬衫和窗外亮部。婚礼、旅行纪实和环境肖像都值得以这卷作基准。",
+  "proof": "默认介质为 Endura Premier，颗粒 31，光晕 10。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 12、135、219 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://www.kodak.com/global/plugins/acrobat/en/professional/products/films/portra/portra400QAs.pdf"
+  ]
+ },
+ "D050": {
+  "iso": "EI 50D",
+  "process": "电影彩负",
+  "summary": "Kodak Vision3 50D · EI 50D\n颗粒很细，明亮外墙与天空的亮度过渡清楚。\n沙滩、雪地与日间远景很合适，放大看屋顶细线。",
+  "history": "VISION3 50D 的型号为 5203 / 7203，面向强日光与细节要求较高的外景。",
+  "look": "颗粒很细，明亮外墙与天空的亮度过渡清楚。",
+  "usage": "沙滩、雪地与日间远景很合适，放大看屋顶细线。",
+  "proof": "默认介质为 Kodak 2383 Print，颗粒 14，光晕 9。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 17、133、203 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "Janusz Kamiński 拍摄《造梦之家》时，大部分日间外景使用了 50D，天色暗下去时换用 250D。",
+  "sources": [
+   "https://www.kodak.com/en/motion/products/camera-films/",
+   "https://www.kodak.com/en/motion/blog-post/the-fabelmans/"
+  ]
+ },
+ "T500": {
+  "iso": "EI 500T",
+  "process": "电影彩负",
+  "summary": "Kodak Vision3 500T · EI 500T\n暗部层次丰富，暖色灯光与冷色环境形成对比，纹理可见。\n可试夜间室内和蓝调时段，和 800T 对照灯泡四周的红晕。",
+  "history": "VISION3 500T 的型号为 5219 / 7219，源自电影制作对低照度曝光、后期调色和高光空间的需求。",
+  "look": "暗部层次丰富，暖色灯光与冷色环境形成对比，纹理可见。",
+  "usage": "可试夜间室内和蓝调时段，和 800T 对照灯泡四周的红晕。",
+  "proof": "默认介质为 Kodak 2383 Print，颗粒 45，光晕 20。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 20、130、198 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "摄影指导 Sean Bobbitt 在《在切瑟尔海滩上》中用 500T 拍摄夜间内景与外景，并以两款日光卷处理白天。",
+  "sources": [
+   "https://www.kodak.com/en/motion/products/camera-films/",
+   "https://www.kodak.com/en/motion/blog-post/on-chesil-beach/"
+  ]
+ },
+ "A100": {
+  "iso": "ISO 100",
+  "process": "E-6",
+  "summary": "Fujifilm Astia 100F · ISO 100\n在反转片中反差较柔，肤色和浅色布料层次细。\n时装和棚拍可与 Provia 比较，尤其看裸露皮肤与服饰的边界。",
+  "history": "ASTIA 100F 是富士专业反转片中面向人像、服饰和精细色彩再现的柔和支线。",
+  "look": "在反转片中反差较柔，肤色和浅色布料层次细。",
+  "usage": "时装和棚拍可与 Provia 比较，尤其看裸露皮肤与服饰的边界。",
+  "proof": "默认介质为 Light box，颗粒 17，光晕 5。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 6、123、176 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://asset.fujifilm.com/www/us/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+  ]
+ },
+ "F100": {
+  "iso": "ISO 100",
+  "process": "E-6",
+  "summary": "Fujifilm Provia 100F · ISO 100\n综合色彩均衡，轮廓干净，鲜明度介于柔和与浓烈的反转片之间。\n把它放在 A 格作参照，另两格比较 Astia 与 Velvia。",
+  "history": "Provia 100F 是富士专业日光反转片中兼顾人物、商品和风光的一款通用片。",
+  "look": "综合色彩均衡，轮廓干净，鲜明度介于柔和与浓烈的反转片之间。",
+  "usage": "把它放在 A 格作参照，另两格比较 Astia 与 Velvia。",
+  "proof": "默认介质为 Light box，颗粒 15，光晕 5。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 4、117、181 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://asset.fujifilm.com/www/us/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+  ]
+ },
+ "V050": {
+  "iso": "ISO 50",
+  "process": "E-6",
+  "summary": "Fujifilm Velvia 50 · ISO 50\n绿、红色饱满，黑位扎实，强光下的色差容易被放大。\n适合日出、森林和岩层。放大检查暗处叶片与红花的细节。",
+  "history": "Velvia 50 以高饱和、细颗粒的日光反转片表现闻名，在风光与自然摄影中长期受到关注。",
+  "look": "绿、红色饱满，黑位扎实，强光下的色差容易被放大。",
+  "usage": "适合日出、森林和岩层。放大检查暗处叶片与红花的细节。",
+  "proof": "默认介质为 Light box，颗粒 15，光晕 6。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 3、120、179 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://asset.fujifilm.com/www/us/files/2020-04/9cdee030ab7fc76bbcfddbcd38650038/ProfessionalFilmDataGuide.pdf"
+  ]
+ },
+ "E100": {
+  "iso": "ISO 100",
+  "process": "E-6",
+  "summary": "Kodak Ektachrome E100 · ISO 100\n细颗粒、清楚的冷暖关系和干净的中性色是主要看点。\n适合旅行纪实与现代建筑，用阴影中的白色和天空判断冷暖。",
+  "history": "Ektachrome E100 是柯达重新推出的日光型彩色反转片，延续可直接观看透明正像的制作传统。",
+  "look": "细颗粒、清楚的冷暖关系和干净的中性色是主要看点。",
+  "usage": "适合旅行纪实与现代建筑，用阴影中的白色和天空判断冷暖。",
+  "proof": "默认介质为 Light box，颗粒 16，光晕 5。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 3、124、181 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://www.kodakprofessional.com/photographers/resources"
+  ]
+ },
+ "HP5P": {
+  "iso": "ISO 400",
+  "process": "银盐黑白",
+  "summary": "Ilford HP5 Plus · ISO 400\n中灰丰富、颗粒清楚，较容易保留深色衣物的层次。\n阴天街头和室内抓拍可与 Tri-X 并排，比较阴影密度和人物轮廓。",
+  "history": "HP5 Plus 延续伊尔福高速黑白负片的发展，常见于纪实、新闻和可用光人像。",
+  "look": "中灰丰富、颗粒清楚，较容易保留深色衣物的层次。",
+  "usage": "阴天街头和室内抓拍可与 Tri-X 并排，比较阴影密度和人物轮廓。",
+  "proof": "默认介质为 Ilford Multigrade IV RC，颗粒 48，光晕 11。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 27、126、218 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "Clara Araujo 在伊尔福访谈中把 HP5 Plus 和 Pan F Plus 列为最喜欢的两款，其中《The Art of Dreaming》用到了 HP5 Plus。",
+  "sources": [
+   "https://www.ilfordphoto.com/technical-data/",
+   "https://www.ilfordphoto.com/in-focus-with-clara-araujo/"
+  ]
+ },
+ "X400": {
+  "iso": "ISO 400",
+  "process": "银盐黑白",
+  "summary": "Kodak Tri-X 400 · ISO 400\n颗粒轮廓鲜明，黑白关系直接，中间调保留材质感。\n用于街拍、逆光剪影与纪实肖像。和 HP5 并排看暗面是否还有表情。",
+  "history": "Tri-X 400 是柯达传统高速全色黑白负片，长久以来活跃于新闻、街头和社会纪实摄影。",
+  "look": "颗粒轮廓鲜明，黑白关系直接，中间调保留材质感。",
+  "usage": "用于街拍、逆光剪影与纪实肖像。和 HP5 并排看暗面是否还有表情。",
+  "proof": "默认介质为 Ilford Multigrade IV RC，颗粒 51，光晕 11。标准档关闭颗粒与光晕后，输入 32、128、224 三块 sRGB 中性灰，得到约 24、127、228 的输出值（Display P3 三通道均值，折为 0–255）。这些读数只描述本软件的配方。",
+  "people": "",
+  "sources": [
+   "https://www.kodak.com/en/still-film/product/professional/tri-x-400-film/"
+  ]
+ }
+}

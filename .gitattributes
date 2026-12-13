@@ -1,0 +1,8 @@
+# Keep the original CIE files byte-for-byte for their published checksums.
+research/cie/* -text -diff
+*.fp81 binary
+*.fpc binary
+*.fpd binary
+*.fps binary
+*.fpt binary
+*.jpg binary

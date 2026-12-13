@@ -1,0 +1,13 @@
+id	name	family	contrast	saturation	warmth	green	black	grain	halo	paper	warmRange	greenRange
+H400	Fujifilm Pro 400H	negative	0.92	0.91	-0.017	0.019	0.013	32	9	matte	-3	7
+EK10	Kodak Ektar 100	negative	1.16	1.25	0.019	-0.004	0.004	13	8	gloss	12	8
+G200	Kodak Gold 200	negative	1.04	1.12	0.048	0.004	0.009	31	13	gloss	12	1
+P400	Kodak Portra 400	negative	0.96	0.98	0.026	-0.006	0.011	31	10	matte	5	-2
+D050	Kodak Vision3 50D	cine	0.95	1.02	0.006	0.002	0.008	14	9	cinema	3	3
+T500	Kodak Vision3 500T	cine	0.95	0.96	-0.039	-0.006	0.015	45	20	cinema	-2	-4
+A100	Fujifilm Astia 100F	slide	1.03	0.98	0.004	-0.003	0.004	17	5	lightbox	2	-1
+F100	Fujifilm Provia 100F	slide	1.12	1.07	-0.009	0.003	0.003	15	5	lightbox	-1	5
+V050	Fujifilm Velvia 50	slide	1.30	1.38	0.012	0.011	0.002	15	6	lightbox	8	15
+E100	Kodak Ektachrome E100	slide	1.13	1.04	-0.004	0.000	0.003	16	5	lightbox	-1	2
+HP5P	Ilford HP5 Plus	bw	1.00	0	0.024	0.015	0.016	48	11	silver	0	0
+X400	Kodak Tri-X 400	bw	1.17	0	0.034	0.012	0.013	51	11	silver	0	0

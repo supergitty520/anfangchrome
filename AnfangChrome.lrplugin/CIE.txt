@@ -1,0 +1,13 @@
+Spectra.fp81 — derived numerical data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+International Commission on Illumination (CIE), Vienna, Austria
+CIE (2019), Colour-matching functions of CIE 1931 standard colorimetric observer
+https://doi.org/10.25039/CIE.DS.xvudnb9b
+CIE (2022), CIE standard illuminant D50
+https://doi.org/10.25039/CIE.DS.etgmuqt5
+Both original datasets are under CC BY-SA 4.0. AnfangChrome adaptations to
+these data are shared under the same license. Changes include 5 nm sampling
+from 380 through 780 nm, normalization, Bradford adaptation to Display P3,
+and fitted nonnegative relative spectra on a chromaticity grid.
+No endorsement by CIE is implied.
