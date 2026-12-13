@@ -8,9 +8,11 @@
 
 By Suxi · [Suxi’s World (English)](https://suxiworld.com/) · [苏西的界（中文主页）](https://blog.suxidejie.com/)
 
-How does the green of a backlit leaf change between Portra 400 and Velvia 50? With the film held constant, how much detail survives in the shadows when you switch papers?
+AnfangChrome is an open-source digital darkroom for Lightroom Classic. It models the path from film exposure to the final print, computing the spectral response of the emulsion, the density of the developed negative and the spectral reflectance of the paper.
 
-AnfangChrome lets you compare film, development and printing independently. It takes your current Lightroom edit, estimates a spectrum from its colours and computes the response of each emulsion layer at 81 wavelengths. The renderer then models density, paper reflectance and tone-dependent grain. All processing runs locally on your Mac.
+In Spectral mode, the engine estimates a relative spectrum from Lightroom’s RGB output. It calculates exposure for each emulsion layer by weighting **81 samples** from **380 to 780 nm** according to the layer’s sensitivity curve. A separate model adjusts grain intensity to the film stock and local tone.
+
+Print the same negative on different papers to compare colour and contrast. Hold the paper constant to see how push and pull development affect highlights and shadows. All processing runs locally on your Mac.
 
 ## Collection 01 · The Essentials
 
@@ -110,12 +112,12 @@ To assemble the installable ZIP and its SHA-256 file in `dist/`, run `sh package
 
 The source code is distributed under the [MIT License](LICENSE). The CIE datasets and adapted spectral atlas retain CC BY-SA 4.0. Image credits and terms are listed in [NOTICE.md](NOTICE.md).
 
-## Author
+If you enjoy AnfangChrome, [star the project on GitHub](https://github.com/supergitty520/anfangchrome) or leave a 👍 on the [release page](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2).
 
-Read Suxi’s writing in English at [Suxi’s World](https://suxiworld.com/) or in Chinese at [苏西的界](https://blog.suxidejie.com/).
+## Suxi’s World · 苏西的界
 
-For development notes, scan the code in WeChat or search for **苏西的界**. Explore side-by-side film comparisons on [Xiaohongshu](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60).
+There’s plenty more to discover beyond AnfangChrome. Follow **苏西的界** on WeChat and [Xiaohongshu](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60).
 
 <img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
 
-Found a recipe you’ll use again? [Star AnfangChrome on GitHub](https://github.com/supergitty520/anfangchrome) to save the project, or leave a 👍 on the [1.0.2 release](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2).
+[Suxi’s World · English](https://suxiworld.com/) · [苏西的界 · 中文](https://blog.suxidejie.com/)

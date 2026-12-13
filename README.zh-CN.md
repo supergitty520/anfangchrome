@@ -8,9 +8,11 @@
 
 作者苏西　·　[苏西的界（中文主页）](https://blog.suxidejie.com/)　·　[Suxi’s World（英文主页）](https://suxiworld.com/)
 
-一片背光的树叶，换上 Portra 400 和 Velvia 50，绿色会差多少？如果只换相纸，叶脉和阴影还能分得开吗？
+AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模拟胶片从曝光到印相的成像过程，分别计算乳剂的光谱响应、显影后的底片密度，以及相纸在不同波长下的反射率。
 
-AnfangChrome 把胶片感色、显影和印相分成三个可以单独比较的步骤。它从 Lightroom 当前的画面估算光谱，在 81 个波长采样点上计算感色层的响应，再模拟显影后的密度、相纸的反射色和随影调变化的颗粒。所有计算都在 Mac 上完成。
+在光谱模式下，引擎从 Lightroom 输出的 RGB 图像估算相对光谱，再根据各感色层的灵敏度曲线，在 **380–780 nm** 范围内对 **81 个波长采样点**加权求和，得到各层的曝光量。独立的颗粒模型根据胶卷特性和局部影调调节颗粒强度。
+
+在同一张底片上更换相纸，可以比较印片的色彩和反差。固定相纸，调整迫冲或减冲档位，则可以观察高光与暗部的层次变化。所有计算都在 Mac 上完成。
 
 ## 第一辑 · 经典胶片
 
@@ -110,12 +112,12 @@ python3 tests/render_test.py
 
 项目源代码采用 [MIT 许可证](LICENSE)。CIE 原始数据与据此生成的光谱表沿用 CC BY-SA 4.0。图像来源与适用条款见[许可与署名](NOTICE.md)。
 
-## 作者与开发手记
+如果喜欢 AnfangChrome，欢迎给[这个项目点一颗 Star](https://github.com/supergitty520/anfangchrome)，或在[发行页](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2)点个 👍。
 
-苏西的文章可以在中文主页[「苏西的界」](https://blog.suxidejie.com/)和英文主页 [Suxi’s World](https://suxiworld.com/) 阅读。
+## 苏西的界 · Suxi’s World
 
-微信公众号**「苏西的界」**分享胶片模拟原理和开发手记，扫码或搜索即可关注。[小红书「苏西的界」](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60)有不同胶卷的原图对照，欢迎留言说说你最后选了哪一卷。
+AnfangChrome 之外，还有很多很酷的东西。欢迎在微信公众号和[小红书](https://www.xiaohongshu.com/user/profile/683a1f66000000001e015e60)关注 **「苏西的界」**。
 
 <img src="docs/images/wechat-official-account-qr.png" width="152" alt="苏西的界 · WeChat 公众号二维码">
 
-如果找到了愿意反复用的配方，欢迎在[仓库首页](https://github.com/supergitty520/anfangchrome)点 **Star** 收藏，或到 [1.0.2 发行页](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2)点个 👍。
+[苏西的界 · 中文主页](https://blog.suxidejie.com/)　·　[Suxi’s World · 英文主页](https://suxiworld.com/)
