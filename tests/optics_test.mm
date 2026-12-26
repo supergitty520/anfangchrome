@@ -35,7 +35,7 @@ int main(int argc,const char **argv) {@autoreleasepool {
         }
     }
     printf("pairs x push: %d; failures %d; smallest step %.8f; mono max channel mismatch %.8f; midgray linear %.4f .. %.4f\n",cases,fail,minStep,maxGray,minMid,maxMid);
-    for(NSString *key in @[@"P400",@"G200",@"V050",@"D050",@"X400",@"HP5P",@"T500",@"E100"]){
+    for(NSString *key in @[@"P400",@"G200",@"V050",@"D050",@"X400",@"HP5P",@"T500",@"E100",@"P160",@"P800",@"C800",@"DL32",@"E64T",@"D250"]){
         Stock s=loadStock(cat,key);
         Paper p=paperFor(s.family=="bw"?"silver":s.family=="slide"?"lightbox":s.family=="cine"?"cinema":"gloss",s.family);
         Emulsion m(a,s,p,0); Cube cube(m);
@@ -55,5 +55,5 @@ int main(int argc,const char **argv) {@autoreleasepool {
         }printf("\n");
     }
     printf("max grey cube error %.6f\n",maxNeutralErr);
-    return fail||cases!=168||maxGray>1e-5||minMid<.15||maxMid>.30||maxErr>.002||maxNeutralErr>.0015;
+    return fail||cases!=672||maxGray>1e-5||minMid<.15||maxMid>.30||maxErr>.002||maxNeutralErr>.0015;
 }}

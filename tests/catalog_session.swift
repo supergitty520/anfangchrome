@@ -12,12 +12,12 @@ import Foundation
         try manifest.joined(separator: "\n").write(to: work.appendingPathComponent("manifest"),
                                                    atomically: true, encoding: .utf8)
         let initial = try Link(work: work, root: root)
-        precondition(initial.stocks.count == 12)
+        precondition(initial.stocks.count == 48)
         precondition(initial.stars == ["HP5P"])
         var kept = initial.lookup["V050"]!.defaults()
         kept.push = 2
         let other = initial.lookup["HP5P"]!.defaults()
-        let validGroup = [other, kept, other]
+        let validGroup = ["P160", "P400", "P800"].map { initial.lookup[$0]!.defaults() }
         for id in ["NONE", "TEST"] {
             precondition(initial.lookup[id] == nil && initial.library[id] == nil)
             var removed = kept

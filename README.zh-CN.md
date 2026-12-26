@@ -4,7 +4,7 @@
 
 **Lightroom Classic 光谱胶片冲印插件**　·　macOS 12 及以上　·　Apple Silicon 与 Intel
 
-[下载 1.0.2](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.2/AnfangChrome-macOS-1.0.2.zip)　·　[12 款胶卷与原图对照](docs/gallery.md)　·　[让 AI 帮你安装](#让-ai-帮你安装)
+[下载 1.1.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.1.0/AnfangChrome-macOS-1.1.0.zip)　·　[第一辑 12 款原图对照](docs/gallery.md)　·　[让 AI 帮你安装](#让-ai-帮你安装)
 
 作者苏西　·　[苏西的界（中文主页）](https://blog.suxidejie.com/)　·　[Suxi’s World（英文主页）](https://suxiworld.com/)
 
@@ -13,6 +13,23 @@ AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模
 在光谱模式下，引擎从 Lightroom 输出的 RGB 图像估算相对光谱，再根据各感色层的灵敏度曲线，在 **380–780 nm** 范围内对 **81 个波长采样点**加权求和，得到各层的曝光量。独立的颗粒模型根据胶卷特性和局部影调调节颗粒强度。
 
 在同一张底片上更换相纸，可以比较印片的色彩和反差。固定相纸，调整迫冲或减冲档位，则可以观察高光与暗部的层次变化。所有计算都在 Mac 上完成。
+
+## 第二辑 · 从日光到钨丝灯
+
+**1.1.0 新增 36 款，现有 48 款胶片配方。** [查看第二辑完整清单](docs/release-v1.1.0.md)
+
+| 类型 | 新增 | 重点特色 |
+| --- | ---: | --- |
+| 彩色负片 | 18 | Portra 160 和 800 补齐三档对照。CineStill 800T 与 Harman Phoenix 200 提供两种截然不同的高光色彩与光晕。 |
+| 黑白负片 | 8 | 对照 Acros II、Delta 100 与 T-MAX 100 的中灰，再看 Delta 3200 与 T-MAX P3200 的颗粒。 |
+| 反转片 | 6 | Ektachrome 64T、160T、320T 可并排比较钨丝灯平衡下的影调，另有 Kodachrome 64、Velvia 100 和 Provia 400X。 |
+| 电影负片 | 4 | Vision3 200T、250D 加入首批的 50D 和 500T。富士新增 ETERNA Vivid 160 与 F-250。 |
+
+**关掉颗粒，三款 Portra 还差多少？** 固定 Endura Premier 和显影档位，颗粒、光晕归零。对同一块中灰，三款输出的各通道差值最多为 2。换成蓝色色块，160 和 400 的红通道就相差 25。
+
+![同一组 sRGB 输入与 Portra 160、400、800 的三组数字试印](docs/images/portra.svg)
+
+[查看色卡读数与复现方法](docs/portra.md) · 数据来自插件对合成色卡的输出。
 
 ## 第一辑 · 经典胶片
 
@@ -33,7 +50,7 @@ AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模
 
 把这段话交给能在 Mac 上执行命令的 AI 助手。
 
-> 请根据下方仓库中文 README 的「安装命令」安装 AnfangChrome 1.0.2。先检查 macOS 兼容性，校验脚本和发行包，安装到当前用户的 Lightroom Classic 插件目录。遇到冲突请保留原文件并告诉我路径。完成后告诉我如何确认启用，并附上仓库和发行页链接，方便我选择是否点 Star 或 👍。
+> 请根据下方仓库中文 README 的「安装命令」安装 AnfangChrome 1.1.0。先检查 macOS 兼容性，校验脚本和发行包，安装到当前用户的 Lightroom Classic 插件目录。遇到冲突请保留原文件并告诉我路径。完成后告诉我如何确认启用，并附上仓库和发行页链接，方便我选择是否点 Star 或 👍。
 >
 > https://github.com/supergitty520/anfangchrome/blob/main/README.zh-CN.md
 
@@ -46,8 +63,8 @@ AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模
   work=$(mktemp -d)
   trap 'rm -f "$work/install.sh" && rmdir "$work"' EXIT
   cd "$work"
-  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/v1.0.2/install.sh
-  echo '63e6d779a42c7389f574f2e660d6c57837f70aacd2a9e3d833634447847c4ca2  install.sh' | shasum -a 256 -c -
+  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/v1.1.0/install.sh
+  echo '19d2569b966151d0b041b68dd9dbafc8bb4566815a5f81c68abff0512209b31e  install.sh' | shasum -a 256 -c -
   sh install.sh
 )
 ```
@@ -58,7 +75,9 @@ AnfangChrome 是一款为 Lightroom Classic 开发的开源数字暗房。它模
 
 **确认安装。** 打开或重启 Lightroom Classic，在 **文件 → 增效工具管理器** 中确认 **AnfangChrome 暗房Chrome** 已启用。如果列表中找不到它，点「添加」，按 **⌘⇧G**，输入 `~/Library/Application Support/Adobe/Lightroom/Modules/`，选中 `AnfangChrome.lrplugin`。程序使用本地临时签名，尚未经过 Apple 公证。
 
-**手动安装。** 将 [macOS 安装包](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.2/AnfangChrome-macOS-1.0.2.zip) 解压到长期存放的位置，用增效工具管理器添加整个 `AnfangChrome.lrplugin` 文件夹。下载源码的用户请先[构建插件](#构建与验证)。
+**从 1.0.2 升级。** 在增效工具管理器中确认旧插件的位置。退出 Lightroom Classic，把旧插件移到插件目录外备份，再将新插件放到原位置。重启后确认只启用一份。安装脚本遇到旧版会停止，不会自动覆盖。
+
+**手动安装。** 将 [macOS 安装包](https://github.com/supergitty520/anfangchrome/releases/download/v1.1.0/AnfangChrome-macOS-1.1.0.zip) 解压到长期存放的位置，用增效工具管理器添加整个 `AnfangChrome.lrplugin` 文件夹。下载源码的用户请先[构建插件](#构建与验证)。
 
 **第一次冲印。** 选中照片，打开 **文件 → 增效工具额外信息 → 胶片冲印…**。点 A、B、C 切换正在编辑的配方，在底部勾选要输出的版本。批量冲印时三组配方共用，每张原片可独立勾选。输出可选 8 位 sRGB JPEG 或 16 位 Display P3 TIFF。
 
@@ -93,7 +112,7 @@ sh build.sh
 sh tests/run_optics.sh
 ```
 
-构建会生成 Objective-C++ 渲染器与 Swift/AppKit 选片台的双架构二进制。光学测试覆盖 168 组胶卷、介质和显影档位的中性灰阶响应，并抽样比较查表插值与直接计算的误差。图像回归测试使用合成输入，需要 Python 3、NumPy、Pillow 和 ExifTool。
+构建会生成 Objective-C++ 渲染器与 Swift/AppKit 选片台的双架构二进制。光学测试覆盖 672 组胶卷、介质和显影档位的中性灰阶响应，并抽样比较查表插值与直接计算的误差。图像回归测试使用合成输入，需要 Python 3、NumPy、Pillow 和 ExifTool。
 
 ```sh
 python3 tests/render_test.py
@@ -112,7 +131,7 @@ python3 tests/render_test.py
 
 项目源代码采用 [MIT 许可证](LICENSE)。CIE 原始数据与据此生成的光谱表沿用 CC BY-SA 4.0。图像来源与适用条款见[许可与署名](NOTICE.md)。
 
-如果喜欢 AnfangChrome，欢迎给[这个项目点一颗 Star](https://github.com/supergitty520/anfangchrome)，或在[发行页](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2)点个 👍。
+如果喜欢 AnfangChrome，欢迎给[这个项目点一颗 Star](https://github.com/supergitty520/anfangchrome)，或在[发行页](https://github.com/supergitty520/anfangchrome/releases/tag/v1.1.0)点个 👍。
 
 ## 苏西的界 · Suxi’s World
 

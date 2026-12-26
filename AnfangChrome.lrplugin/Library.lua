@@ -5,7 +5,7 @@ M.media = {
     slide = {{title='灯箱',value='lightbox'}, {title='暖光投影',value='projector'}},
     cine = {{title='电影正片',value='cinema'}, {title='中性放映',value='neutral'}},
 }
-M.groups = { {title='全部类型',value='all'}, {title='实测校色 · 12 款',value='measured'}, {title='彩色负片',value='negative'},
+M.groups = { {title='全部类型',value='all'}, {title='实测校色 · 48 款',value='measured'}, {title='彩色负片',value='negative'},
     {title='黑白胶卷',value='bw'}, {title='彩色反转片',value='slide'}, {title='电影胶片',value='cine'} }
 
 function M.read(path)

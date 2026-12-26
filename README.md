@@ -4,7 +4,7 @@
 
 **Spectral film and print simulation for Lightroom Classic** · macOS 12+ · Apple Silicon and Intel
 
-[Download 1.0.2](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.2/AnfangChrome-macOS-1.0.2.zip) · [Compare all 12 recipes with the original](docs/gallery.md) · [Install with an AI assistant](#install-with-an-ai-assistant)
+[Download 1.1.0](https://github.com/supergitty520/anfangchrome/releases/download/v1.1.0/AnfangChrome-macOS-1.1.0.zip) · [Collection 01 · 12 original comparisons](docs/gallery.md) · [Install with an AI assistant](#install-with-an-ai-assistant)
 
 By Suxi · [Suxi’s World (English)](https://suxiworld.com/) · [苏西的界（中文主页）](https://blog.suxidejie.com/)
 
@@ -13,6 +13,23 @@ AnfangChrome is an open-source digital darkroom for Lightroom Classic. It models
 In Spectral mode, the engine estimates a relative spectrum from Lightroom’s RGB output. It calculates exposure for each emulsion layer by weighting **81 samples** from **380 to 780 nm** according to the layer’s sensitivity curve. A separate model adjusts grain intensity to the film stock and local tone.
 
 Print the same negative on different papers to compare colour and contrast. Hold the paper constant to see how push and pull development affect highlights and shadows. All processing runs locally on your Mac.
+
+## Collection 02 · From Daylight to Tungsten
+
+**Version 1.1.0 adds 36 recipes for a total of 48.** [Full list of new stocks](docs/release-v1.1.0.md)
+
+| Film type | Added | Key characteristics |
+| --- | ---: | --- |
+| Colour negative | 18 | Portra 160 and 800 complete a three-way comparison with 400. CineStill 800T and Harman Phoenix 200 offer distinct approaches to highlight colour and halation. |
+| Black and white | 8 | Compare midtones in Acros II, Delta 100 and T-MAX 100, then examine grain in Delta 3200 and T-MAX P3200. |
+| Slide | 6 | Compare tungsten-balanced Ektachrome 64T, 160T and 320T. The collection also adds Kodachrome 64, Velvia 100 and Provia 400X. |
+| Motion picture | 4 | Vision3 200T and 250D join 50D and 500T. Fujifilm adds ETERNA Vivid 160 and F-250. |
+
+**What changes when you turn off grain?** With Endura Premier, normal development and zero grain and halation, the three Portra recipes differ by at most two levels per channel on mid-grey. On the blue patch, the red channel alone differs by 25 levels between 160 and 400.
+
+![sRGB input compared with Portra 160, 400 and 800](docs/images/portra.svg)
+
+[Readings and reproducible test](docs/portra.md) · Measured from the plug-in output on a synthetic chart.
 
 ## Collection 01 · The Essentials
 
@@ -33,7 +50,7 @@ Print the same negative on different papers to compare colour and contrast. Hold
 
 Copy this request into an assistant that can run commands on your Mac.
 
-> Install AnfangChrome 1.0.2 for Lightroom Classic using the verified installer in the README below. Check macOS compatibility, verify the script and release, and install for the current user. Preserve existing plug-ins and report any conflicting path. Explain how to check activation and include links to the repository and release so I can choose whether to star the project or leave a 👍.
+> Install AnfangChrome 1.1.0 for Lightroom Classic using the verified installer in the README below. Check macOS compatibility, verify the script and release, and install for the current user. Preserve existing plug-ins and report any conflicting path. Explain how to check activation and include links to the repository and release so I can choose whether to star the project or leave a 👍.
 >
 > https://github.com/supergitty520/anfangchrome
 
@@ -46,8 +63,8 @@ Copy this request into an assistant that can run commands on your Mac.
   work=$(mktemp -d)
   trap 'rm -f "$work/install.sh" && rmdir "$work"' EXIT
   cd "$work"
-  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/v1.0.2/install.sh
-  echo '63e6d779a42c7389f574f2e660d6c57837f70aacd2a9e3d833634447847c4ca2  install.sh' | shasum -a 256 -c -
+  curl -fsSL --proto '=https' --proto-redir '=https' -o install.sh https://raw.githubusercontent.com/supergitty520/anfangchrome/v1.1.0/install.sh
+  echo '19d2569b966151d0b041b68dd9dbafc8bb4566815a5f81c68abff0512209b31e  install.sh' | shasum -a 256 -c -
   sh install.sh
 )
 ```
@@ -58,7 +75,9 @@ The [installer](install.sh) checks the release ZIP against a pinned SHA-256, ver
 
 **Check the installation.** Open or restart Lightroom Classic. In **File → Plug-in Manager**, check that **AnfangChrome 暗房Chrome** is enabled. If missing, click **Add**, press **⌘⇧G** and enter `~/Library/Application Support/Adobe/Lightroom/Modules/`. Select `AnfangChrome.lrplugin`. The app uses ad-hoc signatures and has not been notarized by Apple.
 
-**Manual install.** Unzip the [macOS release](https://github.com/supergitty520/anfangchrome/releases/download/v1.0.2/AnfangChrome-macOS-1.0.2.zip) into a permanent folder and add the entire `AnfangChrome.lrplugin` bundle through Plug-in Manager. A source checkout requires the [build steps](#build-and-verify).
+**Upgrading from 1.0.2.** Locate the old plug-in in Plug-in Manager and quit Lightroom Classic. Move the old bundle outside the plug-in directory as a backup, put the new one in its place and reopen Lightroom. Check that only one copy is active. The installer stops if it finds a different version.
+
+**Manual install.** Unzip the [macOS release](https://github.com/supergitty520/anfangchrome/releases/download/v1.1.0/AnfangChrome-macOS-1.1.0.zip) into a permanent folder and add the entire `AnfangChrome.lrplugin` bundle through Plug-in Manager. A source checkout requires the [build steps](#build-and-verify).
 
 **First print.** Select a photo and choose **File → Plug-in Extras → 胶片冲印…**. The interface is in Chinese. Select A, B or C to change its recipe, then tick the versions to export. Batch mode shares the three recipes and lets you select outputs per photo. Choose 8-bit sRGB JPEG or 16-bit Display P3 TIFF.
 
@@ -93,7 +112,7 @@ sh build.sh
 sh tests/run_optics.sh
 ```
 
-The build creates universal binaries for the Objective-C++ renderer and the Swift/AppKit workbench. The optics test checks neutral response over 168 stock, medium and development combinations and samples interpolation error against direct model evaluation. The image regression suite uses synthetic inputs and requires Python 3, NumPy, Pillow and ExifTool.
+The build creates universal binaries for the Objective-C++ renderer and the Swift/AppKit workbench. The optics test checks neutral response over 672 stock, medium and development combinations and samples interpolation error against direct model evaluation. The image regression suite uses synthetic inputs and requires Python 3, NumPy, Pillow and ExifTool.
 
 ```sh
 python3 tests/render_test.py
@@ -112,7 +131,7 @@ To assemble the installable ZIP and its SHA-256 file in `dist/`, run `sh package
 
 The source code is distributed under the [MIT License](LICENSE). The CIE datasets and adapted spectral atlas retain CC BY-SA 4.0. Image credits and terms are listed in [NOTICE.md](NOTICE.md).
 
-If you enjoy AnfangChrome, [star the project on GitHub](https://github.com/supergitty520/anfangchrome) or leave a 👍 on the [release page](https://github.com/supergitty520/anfangchrome/releases/tag/v1.0.2).
+If you enjoy AnfangChrome, [star the project on GitHub](https://github.com/supergitty520/anfangchrome) or leave a 👍 on the [release page](https://github.com/supergitty520/anfangchrome/releases/tag/v1.1.0).
 
 ## Suxi’s World · 苏西的界
 

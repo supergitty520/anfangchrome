@@ -12,7 +12,7 @@ stocks = plugin / 'Stocks.tsv'
 exe = plugin / 'film-render'
 with stocks.open() as f:
     records = list(csv.DictReader(f, delimiter='\t'))
-assert len(records) == len({s['id'] for s in records}) == 12
+assert len(records) == len({s['id'] for s in records}) == 48
 
 def rgb(path):
     with Image.open(path) as image:
@@ -44,6 +44,13 @@ with tempfile.TemporaryDirectory(prefix='anfangchrome-test-') as directory:
         assert image.shape==(80,120,3) and image.std()>18
         hashes.add(hashlib.sha256(image.tobytes()).digest())
     assert len(hashes)==len(records), 'Non-distinct default outputs'
+    matched = set()
+    for stock in records:
+        out = d/(stock['id']+'-matched.jpg')
+        invoke('render',chart,out,stocks,stock['id'],stock['paper'],0,stock['grain'],
+               stock['halo'],2468,'full','jpeg','matched')
+        matched.add(hashlib.sha256(rgb(out).tobytes()).digest())
+    assert len(matched)==len(records), 'Non-distinct Matched outputs'
     full=d/'full.jpg'
     case=('X400','silver',1,62,32)
     develop(original,full,*case)
@@ -89,8 +96,8 @@ with tempfile.TemporaryDirectory(prefix='anfangchrome-test-') as directory:
     tif = d/'wide.tif';develop(original,tif,'P400','matte',0,31,10,fmt='tiff')
     with Image.open(tif) as im:
         assert im.size==(w,h) and min(im.tag_v2[258])==16 and im.info.get('icc_profile')
-    assert b'AnfangChrome/1.0.2 engine=spectral' in tif.read_bytes() or 'AnfangChrome/1.0.2 engine=spectral' in subprocess.check_output(['exiftool','-UserComment',str(tif)],text=True)
+    assert b'AnfangChrome/1.1.0 engine=spectral' in tif.read_bytes() or 'AnfangChrome/1.1.0 engine=spectral' in subprocess.check_output(['exiftool','-UserComment',str(tif)],text=True)
     develop(original,d/'wrong.tif','X400','projector',0,50,10,fmt='tiff',success=False)
     assert not (d/'wrong.tif').exists()
     assert hashlib.sha256(original.read_bytes()).digest()==original_digest
-print('PASS — 12 distinct stocks, synchronized fit/1:1, paper, push/pull, grain, halo, JPEG/TIFF, metadata, collision protection')
+print('PASS — 48 distinct stocks in Spectral and Matched, synchronized fit/1:1, paper, push/pull, grain, halo, JPEG/TIFF, metadata, collision protection')

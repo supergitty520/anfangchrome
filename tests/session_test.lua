@@ -55,9 +55,9 @@ function dialogs.presentModalDialog(args)
     for i=1,12 do coroutine.yield() end
     assert(props.before and props.after)
     if round==1 then
-        assert(#props.stockItems==12 and props.engine=='matched')
+        assert(#props.stockItems==48 and props.engine=='matched')
         props.group='measured'
-        assert(#props.stockItems==12 and props.engine=='matched')
+        assert(#props.stockItems==48 and props.engine=='matched')
         props.stock='P400'
         for i=1,12 do coroutine.yield() end
         assert(used.matched and props.status:find('Endura Premier'))
@@ -100,8 +100,8 @@ function dialogs.presentModalDialog(args)
     end
     assert(props.onlyFav and #props.stockItems==1 and props.stock=='X400')
     press('★ 已收藏');assert(not props.hasStock and #props.stockItems==0 and not props.stock)
-    props.onlyFav=false;assert(#props.stockItems==12)
-    props.group='slide';assert(#props.stockItems==4)
+    props.onlyFav=false;assert(#props.stockItems==48)
+    props.group='slide';assert(#props.stockItems==10)
     props.recipeChoice='校准彩负';assert(props.engine=='matched' and props.stock=='P400')
     props.recipeChoice='旧版黑白';assert(props.engine=='classic')
     props.recipeChoice='我的黑白';assert(props.engine=='spectral')

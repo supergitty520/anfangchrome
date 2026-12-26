@@ -13,8 +13,8 @@ os_version=$(sw_vers -productVersion)
 [ "${os_version%%.*}" -ge 12 ] || fail "macOS 12 or newer is required."
 [ "$(id -u)" -ne 0 ] || fail "Run as the Lightroom user without sudo."
 
-version=1.0.2
-digest=6fde0a06fac65708f3ba837a77b5298883cb859fe4cb555f37c85082fe337c6d
+version=1.1.0
+digest=dcd883af2338bf9868f8cc6344d526d5c30311a70b9bc5642ea36573f1ce0d10
 asset="AnfangChrome-macOS-$version.zip"
 url="https://github.com/supergitty520/anfangchrome/releases/download/v$version/$asset"
 modules=${1-"$HOME/Library/Application Support/Adobe/Lightroom/Modules"}

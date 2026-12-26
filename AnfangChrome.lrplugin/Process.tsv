@@ -1,3 +1,63 @@
+AP16	ep	Endura Premier	0	-
+AP16	ee	Ektacolor Edge	0	-
+AP16	em	Endura Premier Metallic	0	-
+AP16	pe	Portra Endura	0	-
+AP16	se	Supra Endura	0	-
+AP16	ue	Ultra Endura	0	-
+AP16	et	Endura Transparency	0	-
+AP16	ag	Agfacolor Type 12	1	0
+AP16	cs	Crystal Archive Supreme	0	-
+AP16	ct	Crystal Archive Type II	0	-
+AV20	ep	Endura Premier	0	-
+AV20	ee	Ektacolor Edge	0	-
+AV20	em	Endura Premier Metallic	0	-
+AV20	pe	Portra Endura	0	-
+AV20	se	Supra Endura	0	-
+AV20	ue	Ultra Endura	0	-
+AV20	et	Endura Transparency	0	-
+AV20	ag	Agfacolor Type 12	1	0
+AV20	cs	Crystal Archive Supreme	0	-
+AV20	ct	Crystal Archive Type II	0	-
+C800	ep	Endura Premier	1	-2,-1,0,1,2
+C800	ee	Ektacolor Edge	0	-
+C800	em	Endura Premier Metallic	0	-
+C800	pe	Portra Endura	0	-
+C800	se	Supra Endura	0	-
+C800	ue	Ultra Endura	0	-
+C800	et	Endura Transparency	0	-
+C800	ag	Agfacolor Type 12	0	-
+C800	cs	Crystal Archive Supreme	0	-
+C800	ct	Crystal Archive Type II	0	-
+C200	ep	Endura Premier	0	-
+C200	ee	Ektacolor Edge	0	-
+C200	em	Endura Premier Metallic	0	-
+C200	pe	Portra Endura	0	-
+C200	se	Supra Endura	0	-
+C200	ue	Ultra Endura	0	-
+C200	et	Endura Transparency	0	-
+C200	ag	Agfacolor Type 12	0	-
+C200	cs	Crystal Archive Supreme	0	-
+C200	ct	Crystal Archive Type II	1	0
+NA16	ep	Endura Premier	0	-
+NA16	ee	Ektacolor Edge	0	-
+NA16	em	Endura Premier Metallic	0	-
+NA16	pe	Portra Endura	0	-
+NA16	se	Supra Endura	0	-
+NA16	ue	Ultra Endura	0	-
+NA16	et	Endura Transparency	0	-
+NA16	ag	Agfacolor Type 12	0	-
+NA16	cs	Crystal Archive Supreme	0	-
+NA16	ct	Crystal Archive Type II	1	0
+FS16	ep	Endura Premier	0	-
+FS16	ee	Ektacolor Edge	0	-
+FS16	em	Endura Premier Metallic	0	-
+FS16	pe	Portra Endura	0	-
+FS16	se	Supra Endura	0	-
+FS16	ue	Ultra Endura	0	-
+FS16	et	Endura Transparency	0	-
+FS16	ag	Agfacolor Type 12	0	-
+FS16	cs	Crystal Archive Supreme	0	-
+FS16	ct	Crystal Archive Type II	1	0
 H400	ep	Endura Premier	0	-
 H400	ee	Ektacolor Edge	0	-
 H400	em	Endura Premier Metallic	0	-
@@ -8,6 +68,56 @@ H400	et	Endura Transparency	0	-
 H400	ag	Agfacolor Type 12	0	-
 H400	cs	Crystal Archive Supreme	0	-
 H400	ct	Crystal Archive Type II	1	0
+FZ80	ep	Endura Premier	0	-
+FZ80	ee	Ektacolor Edge	0	-
+FZ80	em	Endura Premier Metallic	0	-
+FZ80	pe	Portra Endura	0	-
+FZ80	se	Supra Endura	0	-
+FZ80	ue	Ultra Endura	0	-
+FZ80	et	Endura Transparency	0	-
+FZ80	ag	Agfacolor Type 12	0	-
+FZ80	cs	Crystal Archive Supreme	0	-
+FZ80	ct	Crystal Archive Type II	1	0
+SP40	ep	Endura Premier	0	-
+SP40	ee	Ektacolor Edge	0	-
+SP40	em	Endura Premier Metallic	0	-
+SP40	pe	Portra Endura	0	-
+SP40	se	Supra Endura	0	-
+SP40	ue	Ultra Endura	0	-
+SP40	et	Endura Transparency	0	-
+SP40	ag	Agfacolor Type 12	0	-
+SP40	cs	Crystal Archive Supreme	0	-
+SP40	ct	Crystal Archive Type II	1	0
+RE10	ep	Endura Premier	0	-
+RE10	ee	Ektacolor Edge	0	-
+RE10	em	Endura Premier Metallic	0	-
+RE10	pe	Portra Endura	0	-
+RE10	se	Supra Endura	0	-
+RE10	ue	Ultra Endura	0	-
+RE10	et	Endura Transparency	0	-
+RE10	ag	Agfacolor Type 12	0	-
+RE10	cs	Crystal Archive Supreme	0	-
+RE10	ct	Crystal Archive Type II	1	0
+S400	ep	Endura Premier	0	-
+S400	ee	Ektacolor Edge	0	-
+S400	em	Endura Premier Metallic	0	-
+S400	pe	Portra Endura	0	-
+S400	se	Supra Endura	0	-
+S400	ue	Ultra Endura	0	-
+S400	et	Endura Transparency	0	-
+S400	ag	Agfacolor Type 12	0	-
+S400	cs	Crystal Archive Supreme	0	-
+S400	ct	Crystal Archive Type II	1	0
+PH20	ep	Endura Premier	0	-
+PH20	ee	Ektacolor Edge	0	-
+PH20	em	Endura Premier Metallic	0	-
+PH20	pe	Portra Endura	1	-2,-1,0,1,2
+PH20	se	Supra Endura	0	-
+PH20	ue	Ultra Endura	0	-
+PH20	et	Endura Transparency	0	-
+PH20	ag	Agfacolor Type 12	0	-
+PH20	cs	Crystal Archive Supreme	0	-
+PH20	ct	Crystal Archive Type II	0	-
 EK10	ep	Endura Premier	1	0
 EK10	ee	Ektacolor Edge	0	-
 EK10	em	Endura Premier Metallic	0	-
@@ -18,6 +128,16 @@ EK10	et	Endura Transparency	0	-
 EK10	ag	Agfacolor Type 12	0	-
 EK10	cs	Crystal Archive Supreme	0	-
 EK10	ct	Crystal Archive Type II	0	-
+CP20	ep	Endura Premier	0	-
+CP20	ee	Ektacolor Edge	1	0
+CP20	em	Endura Premier Metallic	0	-
+CP20	pe	Portra Endura	0	-
+CP20	se	Supra Endura	0	-
+CP20	ue	Ultra Endura	0	-
+CP20	et	Endura Transparency	0	-
+CP20	ag	Agfacolor Type 12	0	-
+CP20	cs	Crystal Archive Supreme	0	-
+CP20	ct	Crystal Archive Type II	0	-
 G200	ep	Endura Premier	0	0,1
 G200	ee	Ektacolor Edge	1	-1,0,1
 G200	em	Endura Premier Metallic	0	-
@@ -28,6 +148,16 @@ G200	et	Endura Transparency	0	-
 G200	ag	Agfacolor Type 12	0	-
 G200	cs	Crystal Archive Supreme	0	-
 G200	ct	Crystal Archive Type II	0	-
+P160	ep	Endura Premier	1	0
+P160	ee	Ektacolor Edge	0	-
+P160	em	Endura Premier Metallic	0	-
+P160	pe	Portra Endura	0	-
+P160	se	Supra Endura	0	-
+P160	ue	Ultra Endura	0	-
+P160	et	Endura Transparency	0	-
+P160	ag	Agfacolor Type 12	0	-
+P160	cs	Crystal Archive Supreme	0	-
+P160	ct	Crystal Archive Type II	0	-
 P400	ep	Endura Premier	1	-2,-1,0,1,2
 P400	ee	Ektacolor Edge	0	0
 P400	em	Endura Premier Metallic	0	0
@@ -38,10 +168,76 @@ P400	et	Endura Transparency	0	0
 P400	ag	Agfacolor Type 12	0	0
 P400	cs	Crystal Archive Supreme	0	0
 P400	ct	Crystal Archive Type II	0	0
+P800	ep	Endura Premier	1	0
+P800	ee	Ektacolor Edge	0	-
+P800	em	Endura Premier Metallic	0	-
+P800	pe	Portra Endura	0	-
+P800	se	Supra Endura	0	-
+P800	ue	Ultra Endura	0	-
+P800	et	Endura Transparency	0	-
+P800	ag	Agfacolor Type 12	0	-
+P800	cs	Crystal Archive Supreme	0	-
+P800	ct	Crystal Archive Type II	0	-
+U400	ep	Endura Premier	0	-
+U400	ee	Ektacolor Edge	1	0
+U400	em	Endura Premier Metallic	0	-
+U400	pe	Portra Endura	0	-
+U400	se	Supra Endura	0	-
+U400	ue	Ultra Endura	0	-
+U400	et	Endura Transparency	0	-
+U400	ag	Agfacolor Type 12	0	-
+U400	cs	Crystal Archive Supreme	0	-
+U400	ct	Crystal Archive Type II	0	-
+KC40	ep	Endura Premier	1	0
+KC40	ee	Ektacolor Edge	0	-
+KC40	em	Endura Premier Metallic	0	-
+KC40	pe	Portra Endura	0	-
+KC40	se	Supra Endura	0	-
+KC40	ue	Ultra Endura	0	-
+KC40	et	Endura Transparency	0	-
+KC40	ag	Agfacolor Type 12	0	-
+KC40	cs	Crystal Archive Supreme	0	-
+KC40	ct	Crystal Archive Type II	0	-
+KC16	ep	Endura Premier	1	0
+KC16	ee	Ektacolor Edge	0	-
+KC16	em	Endura Premier Metallic	0	-
+KC16	pe	Portra Endura	0	-
+KC16	se	Supra Endura	0	-
+KC16	ue	Ultra Endura	0	-
+KC16	et	Endura Transparency	0	-
+KC16	ag	Agfacolor Type 12	0	-
+KC16	cs	Crystal Archive Supreme	0	-
+KC16	ct	Crystal Archive Type II	0	-
+LC40	ep	Endura Premier	0	-
+LC40	ee	Ektacolor Edge	1	0
+LC40	em	Endura Premier Metallic	0	-
+LC40	pe	Portra Endura	0	-
+LC40	se	Supra Endura	0	-
+LC40	ue	Ultra Endura	0	-
+LC40	et	Endura Transparency	0	-
+LC40	ag	Agfacolor Type 12	0	-
+LC40	cs	Crystal Archive Supreme	0	-
+LC40	ct	Crystal Archive Type II	0	-
+EV16	kd	Kodak 2383 Print	0	-
+EV16	kp	Kodak 2393 Premier Print	0	-
+EV16	ac	Agfa CP30 Print	0	-
+EV16	fe	Fuji ETERNA-CP Print	1	0
+F250	kd	Kodak 2383 Print	0	-
+F250	kp	Kodak 2393 Premier Print	0	-
+F250	ac	Agfa CP30 Print	0	-
+F250	fe	Fuji ETERNA-CP Print	1	0
 D050	kd	Kodak 2383 Print	1	0
 D050	kp	Kodak 2393 Premier Print	0	-
 D050	ac	Agfa CP30 Print	0	-
 D050	fe	Fuji ETERNA-CP Print	0	-
+T200	kd	Kodak 2383 Print	1	0
+T200	kp	Kodak 2393 Premier Print	0	-
+T200	ac	Agfa CP30 Print	0	-
+T200	fe	Fuji ETERNA-CP Print	0	-
+D250	kd	Kodak 2383 Print	1	-2,-1,0,1,2
+D250	kp	Kodak 2393 Premier Print	0	0
+D250	ac	Agfa CP30 Print	0	0
+D250	fe	Fuji ETERNA-CP Print	0	0
 T500	kd	Kodak 2383 Print	1	-1,0,1
 T500	kp	Kodak 2393 Premier Print	0	-
 T500	ac	Agfa CP30 Print	0	-
@@ -52,15 +248,57 @@ A100	ra	Ektachrome Radiance III	0	-
 F100	lb	Light box	1	0
 F100	pj	Projector	0	-
 F100	ra	Ektachrome Radiance III	0	-
+F400	lb	Light box	1	0
+F400	pj	Projector	0	-
+F400	ra	Ektachrome Radiance III	0	-
 V050	lb	Light box	1	-1,0,1
 V050	pj	Projector	0	-
 V050	ra	Ektachrome Radiance III	0	0
+V100	lb	Light box	1	0
+V100	pj	Projector	0	-
+V100	ra	Ektachrome Radiance III	0	-
+E64T	lb	Light box	1	0
+E64T	pj	Projector	0	-
+E64T	ra	Ektachrome Radiance III	0	-
+E16T	lb	Light box	1	0
+E16T	pj	Projector	0	-
+E16T	ra	Ektachrome Radiance III	0	-
+E32T	lb	Light box	1	0
+E32T	pj	Projector	0	-
+E32T	ra	Ektachrome Radiance III	0	-
 E100	lb	Light box	1	-2,-1,0,1,2
 E100	pj	Projector	0	0
 E100	ra	Ektachrome Radiance III	0	0,1
+K064	lb	Light box	1	0
+K064	pj	Projector	0	-
+K064	ra	Ektachrome Radiance III	0	-
+AC10	rc	Ilford Multigrade IV RC	1	0
+AC10	fb	Ilford Multigrade FB Classic	0	-
+AC10	wt	Ilford Multigrade FB Warmtone	0	-
+DL10	rc	Ilford Multigrade IV RC	1	0
+DL10	fb	Ilford Multigrade FB Classic	0	-
+DL10	wt	Ilford Multigrade FB Warmtone	0	-
+DL40	rc	Ilford Multigrade IV RC	1	0
+DL40	fb	Ilford Multigrade FB Classic	0	-
+DL40	wt	Ilford Multigrade FB Warmtone	0	-
+DL32	rc	Ilford Multigrade IV RC	1	0
+DL32	fb	Ilford Multigrade FB Classic	0	-
+DL32	wt	Ilford Multigrade FB Warmtone	0	-
+FP4P	rc	Ilford Multigrade IV RC	1	0
+FP4P	fb	Ilford Multigrade FB Classic	0	-
+FP4P	wt	Ilford Multigrade FB Warmtone	0	-
 HP5P	rc	Ilford Multigrade IV RC	1	-1,0,1
 HP5P	fb	Ilford Multigrade FB Classic	0	-
 HP5P	wt	Ilford Multigrade FB Warmtone	0	-1,0
+TM10	rc	Ilford Multigrade IV RC	1	0
+TM10	fb	Ilford Multigrade FB Classic	0	-
+TM10	wt	Ilford Multigrade FB Warmtone	0	-
+TM40	rc	Ilford Multigrade IV RC	1	0
+TM40	fb	Ilford Multigrade FB Classic	0	-
+TM40	wt	Ilford Multigrade FB Warmtone	0	-
+TMP3	rc	Ilford Multigrade IV RC	1	0
+TMP3	fb	Ilford Multigrade FB Classic	0	-
+TMP3	wt	Ilford Multigrade FB Warmtone	0	-
 X400	rc	Ilford Multigrade IV RC	1	-2,-1,0,1,2
 X400	fb	Ilford Multigrade FB Classic	0	0
 X400	wt	Ilford Multigrade FB Warmtone	0	0

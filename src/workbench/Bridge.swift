@@ -97,7 +97,7 @@ final class Link {
             let paper=Paper(id:r[3]=="1" ? st.paper:"fp_"+r[1],name:r[2],direct:r[4].split(separator:",").compactMap{Int($0)})
             if r[3]=="1" {db[r[0]]?.media.insert(paper,at:0)} else {db[r[0]]?.media.append(paper)}
         }
-        guard db.count==12,db.values.allSatisfy({$0.media.first?.id==$0.paper}) else {throw Problem("请重新安装完整的 AnfangChrome")}
+        guard db.count==48,db.values.allSatisfy({$0.media.first?.id==$0.paper}) else {throw Problem("请重新安装完整的 AnfangChrome")}
         lookup=db; stocks=db.values.sorted{$0.name.localizedStandardCompare($1.name) == .orderedAscending}
         library=try JSONDecoder().decode([String:Article].self,from:Data(contentsOf:root.appendingPathComponent("Films.json")))
         guard Set(library.keys)==Set(db.keys) else {throw Problem("胶片档案与胶卷索引不符")}

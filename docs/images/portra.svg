@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 590" width="1200" height="590" role="img">
+<title>AnfangChrome 1.1.0 · Portra 160, 400 and 800 against the same sRGB input</title>
+<rect width="1200" height="590" fill="#151719"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#f5f1e6">
+<text x="40" y="48" font-size="24" font-weight="600">AnfangChrome</text>
+<text x="1160" y="46" text-anchor="end" font-size="17" letter-spacing="2" fill="#c8c6bd">02    /    PORTRA    ·    sRGB</text>
+<path d="M40 70H1160" stroke="#45474a"/>
+<text x="40" y="115" font-size="20" fill="#e0b985" letter-spacing="2">INPUT</text>
+<rect x="40" y="135" width="274" height="88" fill="#808080"/>
+<text x="177" y="249" text-anchor="middle" font-family="monospace" font-size="18">128 · 128 · 128</text>
+<rect x="40" y="268" width="274" height="88" fill="#5080b9"/>
+<text x="177" y="382" text-anchor="middle" font-family="monospace" font-size="18">80 · 128 · 185</text>
+<rect x="40" y="401" width="274" height="88" fill="#b45a4b"/>
+<text x="177" y="515" text-anchor="middle" font-family="monospace" font-size="18">180 · 90 · 75</text>
+<text x="322" y="115" font-size="20" fill="#f5f1e6" letter-spacing="2">PORTRA 160</text>
+<rect x="322" y="135" width="274" height="88" fill="#84878c"/>
+<text x="459" y="249" text-anchor="middle" font-family="monospace" font-size="18">132 · 135 · 140</text>
+<rect x="322" y="268" width="274" height="88" fill="#098ec9"/>
+<text x="459" y="382" text-anchor="middle" font-family="monospace" font-size="18">9 · 142 · 201</text>
+<rect x="322" y="401" width="274" height="88" fill="#ca4c33"/>
+<text x="459" y="515" text-anchor="middle" font-family="monospace" font-size="18">202 · 76 · 51</text>
+<text x="604" y="115" font-size="20" fill="#f5f1e6" letter-spacing="2">PORTRA 400</text>
+<rect x="604" y="135" width="274" height="88" fill="#86878b"/>
+<text x="741" y="249" text-anchor="middle" font-family="monospace" font-size="18">134 · 135 · 139</text>
+<rect x="604" y="268" width="274" height="88" fill="#228fc8"/>
+<text x="741" y="382" text-anchor="middle" font-family="monospace" font-size="18">34 · 143 · 200</text>
+<rect x="604" y="401" width="274" height="88" fill="#c04a2e"/>
+<text x="741" y="515" text-anchor="middle" font-family="monospace" font-size="18">192 · 74 · 46</text>
+<text x="886" y="115" font-size="20" fill="#f5f1e6" letter-spacing="2">PORTRA 800</text>
+<rect x="886" y="135" width="274" height="88" fill="#85868a"/>
+<text x="1023" y="249" text-anchor="middle" font-family="monospace" font-size="18">133 · 134 · 138</text>
+<rect x="886" y="268" width="274" height="88" fill="#137abd"/>
+<text x="1023" y="382" text-anchor="middle" font-family="monospace" font-size="18">19 · 122 · 189</text>
+<rect x="886" y="401" width="274" height="88" fill="#d25235"/>
+<text x="1023" y="515" text-anchor="middle" font-family="monospace" font-size="18">210 · 82 · 53</text>
+<path d="M40 540H1160" stroke="#45474a"/>
+<text x="40" y="574" font-size="17" fill="#c8c6bd">Matched    /    Endura Premier    /    Normal development    /    Grain 0    /    Halation 0</text></g></svg>
